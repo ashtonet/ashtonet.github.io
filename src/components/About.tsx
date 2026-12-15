@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { BrainCircuit, Camera, Code2, Database, Globe2, Map, Mountain } from 'lucide-react'
+import { ArrowUpRight, BrainCircuit, Camera, Code2, Database, Globe2, Languages, Map, Mountain, Users } from 'lucide-react'
 
 const skills = [
   { icon: Code2, title: 'Software Engineering', text: 'Building production software with Python, React, APIs, automation, data pipelines, and reliability-focused engineering practices.' },
@@ -14,6 +14,14 @@ const facts = [
   { icon: Globe2, label: 'Travel', value: 'Visited 52 countries & territories' },
   { icon: Mountain, label: 'Outdoors', value: 'Backpacking and hiking' },
   { icon: Camera, label: 'Travel photography', value: 'Documenting the places and perspectives I find along the way' },
+  { icon: Languages, label: 'Languages', value: 'English (native), German (B1), Spanish (A2)' },
+]
+
+const activities = [
+  { name: 'Michigan Data Science Team', date: '2024', href: 'https://mdst.club' },
+  { name: 'University of Michigan EV & Mobility Scholars', date: '2023 — 2026', href: 'https://mcity.umich.edu/what-mcity-offers/for-students/michigander-scholars-program/', note: 'A student program focused on electric vehicles, mobility systems, and transportation technology.' },
+  { name: 'MHackers', date: '2022 — 2024', href: 'https://michhackers.com' },
+  { name: 'FIRST Robotics', date: '2021 — 2022', href: 'https://www.firstinspires.org' },
 ]
 
 export default function About() {
@@ -37,7 +45,7 @@ export default function About() {
           </motion.div>
         </div>
 
-        <div className="mt-14 grid gap-3 md:grid-cols-3">
+        <div className="mt-14 grid gap-3 md:grid-cols-2 lg:grid-cols-4">
           {facts.map(({ icon: Icon, label, value }, index) => (
             <motion.div key={label} initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .06 }} className="glass card flex items-center gap-4 p-5">
               <div className="icon-box"><Icon size={18} /></div>
@@ -59,6 +67,25 @@ export default function About() {
                 <h4 className="mt-5 font-semibold text-white">{title}</h4>
                 <p className="mt-2 text-sm leading-6 text-slate-500">{text}</p>
               </motion.article>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-20">
+          <div className="eyebrow">Leadership & activities</div>
+          <h3 className="mt-3 text-3xl font-semibold tracking-[-.04em] text-white">Beyond the codebase.</h3>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {activities.map((item, index) => (
+              <motion.div key={item.name} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .05 }} className="glass card flex items-start gap-4 p-5">
+                <div className="icon-box shrink-0"><Users size={17} /></div>
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <a href={item.href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-white transition hover:text-indigo-300">{item.name}<ArrowUpRight size={13} /></a>
+                  </div>
+                  <p className="mt-1 text-sm text-slate-500">{item.date}</p>
+                  {item.note && <p className="mt-2 text-sm leading-6 text-slate-500">{item.note}</p>}
+                </div>
+              </motion.div>
             ))}
           </div>
         </div>

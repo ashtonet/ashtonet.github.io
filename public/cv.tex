@@ -1,6 +1,6 @@
 %-------------------------
-% Resume in Latex
-% Author : Jake Gutierrez
+% CV in LaTeX
+% Template author: Jake Gutierrez
 % Based off of: https://github.com/sb2nov/resume
 % License : MIT
 %------------------------
@@ -65,7 +65,7 @@
 % Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
-    {#1 \vspace{-2pt}}
+    {#1\unskip\vspace{-2pt}}
   }
 }
 
@@ -106,6 +106,17 @@
     \end{tabular*}\vspace{-7pt}
 }
 
+\newcommand{\resumeNestedProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.95\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{0pt}
+}
+\newcommand{\resumeNestedListStart}{\begin{itemize}[leftmargin=0.15in, label={}, topsep=6pt, itemsep=10pt, parsep=0pt, partopsep=0pt]}
+\newcommand{\resumeNestedListEnd}{\end{itemize}\vspace{-4pt}}
+\newcommand{\resumeNestedItemListStart}{\begin{itemize}[label=$\vcenter{\hbox{\tiny$\bullet$}}$, topsep=4pt, partopsep=0pt, itemsep=2.5pt, parsep=2.5pt]}
+\newcommand{\resumeNestedItemListEnd}{\end{itemize}\vspace{-5pt}}
+
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
@@ -117,39 +128,118 @@
 
 \linespread{1} % determines line spacing
 %-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \begin{document}
 
 %----------Basic HEADING----------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\href{https://ashtonet.github.io/}{\Large Ashton E. Thomas}} & \href{mailto:aethom@umich.edu}{aethom@umich.edu}\\
-  \href{https://ashtonet.github.io}{ashtonet.github.io} & \href{https://linkedin.com/in/aethom}{linkedin.com/in/aethom} \\
-  \href{https://github.com/aethom00}{github.com/aethom00} & New York, NY / Hoboken, New Jersey, USA \\
+  \textbf{\href{https://aethom00.github.io/}{\Large Ashton E. Thomas}} & \href{mailto:aethom@umich.edu}{aethom@umich.edu}\\
+  \href{https://aethom00.github.io}{aethom00.github.io} & \href{https://linkedin.com/in/aethom}{linkedin.com/in/aethom} \\
+  \href{https://github.com/aethom00}{github.com/aethom00} & New York, NY / New Jersey, USA \\
 \end{tabular*}
 
 %-----------EDUCATION-----------
 \section{Education}
     \resumeSubHeadingListStart
         \resumeSubheading
-            {\href{https://rackham.umich.edu}{University of Michigan - Rackham Graduate School}}{2025 -- 2026}
+            {\href{https://rackham.umich.edu}{University of Michigan - Rackham Graduate School}}{08/2025 -- 05/2026}
             {M.S.E. Computer Engineering, Computer Vision Concentration}{Ann Arbor, MI, USA}
-        \resumeEducationDetails{summa cum laude; GPA -- 4.00/4.00}{Machine Learning, Robotic Kinematics \& Dynamics, Applied Math for Robotics, Cryptography, Quantum Computing, Surveillance \& Public Datasets, Statistics with R, Civil Engineering Directed Study}
+        \resumeEducationDetails{summa cum laude, GPA -- 4.00 / 4.00, completed while working full-time at Amazon}{Machine Learning, Robotic Kinematics \& Dynamics, Applied Math for Robotics, Cryptography, Quantum Computing, Surveillance \& Public Datasets, Statistics with R, Civil Engineering Directed Study}
         \resumeSubheading
             {\href{https://www.engin.umich.edu}{University of Michigan College of Engineering}}{08/2022 -- 05/2025}
-            {B.S.E. Computer Science Engineering; Minor in International Engineering}{Ann Arbor, MI, USA}
-        \resumeEducationDetails{summa cum laude; GPA -- 3.8/4.0}{Discrete Math, Data Structures \& Algorithms, Computer Organization, Theoretical Computer Science, Extended Reality, Operating Systems, Web Systems, Probability, Data Analytics}
+            {B.S.E. Computer Science Engineering, Minor in International Engineering}{Ann Arbor, MI, USA}
+        \resumeEducationDetails{summa cum laude, GPA -- 3.8 / 4.0}{Discrete Math, Data Structures \& Algorithms, Computer Organization, Theoretical Computer Science, Extended Reality, Operating Systems, Web Systems, Probability, Data Analytics}
         \resumeSubheading
-            {\href{https://www.nmc.edu}{Northwestern Michigan College -- Dual Enrollment}}{2020 -- 2022}
+            {\href{https://www.nmc.edu}{Northwestern Michigan College -- Dual Enrollment}}{08/2021 -- 05/2022}
             {A.S.A. Liberal Arts, summa cum laude, GPA -- 3.96 / 4.00}{Traverse City, MI, USA}
-        \resumeSubheading
-            {\href{https://www.tcaps.net/o/tcwshs}{Traverse City West Senior High School}}{2018 -- 2022}
-            {High School Diploma}{Traverse City, MI, USA}
     \resumeSubHeadingListEnd
 
 %-----------RESEARCH INTERESTS-----------
 \section{Research Interests}
-    \small{Research interests include computer vision, artificial intelligence, machine learning, mapping algorithms, and reliable software systems, with emphasis on practical systems for geolocation, neural data analysis, and agentic engineering workflows.}
+    \small{Research interests include computer vision, artificial intelligence, machine learning, mapping algorithms, and reliable data and software systems, with emphasis on practical systems for geolocation, neural data analysis, and agentic engineering workflows.}
+
+%-----------EXPERIENCE-----------
+
+\section{Professional Experience}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+            {\href{https://www.amazon.com}{Amazon}}{09/2024 -- Present}
+            {Software Development Engineer}{New York, NY \& Boston, MA, USA}
+            \resumeItemListStart
+                \resumeItem{On a 12+ person team, build internal data platforms and services that measure engineering productivity and AI adoption across Amazon, used directly by Amazon leadership and Finance to make business decisions.}
+                \resumeItem{In 2026 alone, ranked in the top 5\% of $\sim$35,000 Amazon SDE IIs by merged code changes (570+ merges, 2.6$\times$ the SDE II average), plus 135 code reviews for teammates.}
+                \resumeItem{Ran a 150-run experiment to convince the org that standardized agent context files make AI agents more accurate and faster, raising accuracy from 76\% to 100\% with $\sim$6$\times$ fewer tool calls, then rolled the files out to 20+ codebases.}
+                \resumeItem{Resolved 141 on-call tickets (76 high-severity), at times covering two rotations at once. Wrote triage runbooks for 5 alarm classes, added page-load canaries, cleaned up obsolete alarms, and helped stand up and secure the team's Airflow (MWAA) platform with least-privilege access permissions.}
+            \resumeItemListEnd
+            \resumeNestedListStart
+                \resumeNestedProjectHeading
+                    {\textbf{AI Efficiency Dashboard} (SQL, dbt, Redshift, Airflow, QuickSight)}{2026}
+                    \resumeNestedItemListStart
+                        \resumeItem{Scoped the dashboard from a four-visual prototype for senior leaders, then built 14 tables and views in $\sim$4 weeks, including a shared population roster, a model pricing dimension, and token, top-spender, cohort-concentration (top 1--50\% of spenders), and leader-percentile facts.}
+                        \resumeItem{Built a point-in-time org-hierarchy bridge with incremental daily snapshots ($\sim$218M rows per snapshot, 377B total) so every fact rolls leaders up through one definition, plus a two-level manager rollup that feeds an above-limit spend Sankey.}
+                        \resumeItem{Kept every tile consistent while the design kept changing, using standardized rolling windows and output checks. Released to 2,000+ leaders and Finance staff, including directors and VPs, and the analysis found 1,795 builders over the company AI limit, accounting for 16\% of employee AI spend.}
+                        \resumeItem{Audited inherited AI cost data and found two errors already reaching leadership and Finance, a 77\% token overcount (proven on 78M events) and a seven-figure spend undercount (up to 23\% of tokens missed). Added automated source-to-target accuracy checks to every AI tool's pipeline and drove the fix for the pricing gap across three teams' systems, shipping the upstream changes in 4 packages of another org's metering service.}
+                    \resumeNestedItemListEnd
+                \resumeNestedProjectHeading
+                    {\textbf{AI Efficiency Agent} (SQL, dbt, Spark, AWS Glue, Airflow)}{2026}
+                    \resumeNestedItemListStart
+                        \resumeItem{Built the full per-employee data stack behind an AI assistant that shows each of $\sim$310K employees their own AI usage, including model-price ingestion, per-event and per-employee usage tables, and nine per-employee metrics covering AI hours, internal spend, tokens, opportunity cost, and merged code changes, with percentile rankings.}
+                        \resumeItem{Served the metrics through a Highly Confidential, self-only access tier with a privacy filter for five works-council countries, reconciled to the leadership dashboard with 0 difference across 190T tokens.}
+                        \resumeItem{Built the team's first backfill pipeline for Highly Confidential data and an isolated pre-production test pipeline that can never publish to production, so Highly Confidential metric changes can be proven end to end before release.}
+                    \resumeNestedItemListEnd
+                \resumeNestedProjectHeading
+                    {\textbf{Autonomous Coding Agent} (Python, Strands, Bedrock, TypeScript CDK, Fargate, DynamoDB)}{2026}
+                    \resumeNestedItemListStart
+                        \resumeItem{Proposed and designed an agent that carries already-specified engineering tasks to a reviewed code change, weighing four approaches and placing the model only where the work is mechanical but varied.}
+                        \resumeItem{Made every guarantee deterministic code rather than prompting. The model never chooses tasks, opens the initial review, merges, or closes a task, empty changes are rejected, and a human approves every merge.}
+                        \resumeItem{Built the event-driven infrastructure with Fargate workers triggered by EventBridge and SNS, DynamoDB state with atomic task claims and rollback, Bedrock over PrivateLink, and an automated review gate before each code review. The proof run took a task to a published review in 48 minutes with every analyzer passing.}
+                    \resumeNestedItemListEnd
+                \resumeNestedProjectHeading
+                    {\textbf{Data Lake Column-Level Privacy} (Java, Smithy, DynamoDB, Athena, Redshift, Spark)}{2026}
+                    \resumeNestedItemListStart
+                        \resumeItem{Designed column-level privacy enforcement across Athena, Redshift, and Spark (18 protected columns, 13 datasets, $\sim$730 subscriptions), removing a multi-week privacy review for most consumers. The Audible team used it as the template for its CLI telemetry design.}
+                    \resumeNestedItemListEnd
+                \resumeNestedProjectHeading
+                    {\textbf{Self-Service Data Access for Leadership} (Python, Bash, SQL, Redshift, IAM, Claude Code)}{2026}
+                    \resumeNestedItemListStart
+                        \resumeItem{Self-initiated after seeing leaders' data questions pass through two or three people before reaching an engineer, sometimes taking days, then proposed and built a secure way for leaders to query the data directly themselves in natural language.}
+                        \resumeItem{Designed a read-only analyst role for six Confidential Redshift clusters and the data lake, validated with 33 of 33 access-policy simulations, while keeping Highly Confidential data behind a separate per-person onboarding to follow least privilege.}
+                        \resumeItem{Built a query CLI with short-lived credentials (no stored passwords) and an AI assistant that resolves each user's access tier, writes SQL from a self-rebuilding catalog of 800+ official metrics, and checks results against published values.}
+                        \resumeItem{Used directly by Finance and my VP, who built an AI spend summary tool and token forecast on top of it.}
+                    \resumeNestedItemListEnd
+                \resumeNestedProjectHeading
+                    {\textbf{Tech Survey Platform} (Ruby on Rails, JavaScript, AWS Lambda, CloudWatch, S3)}{2025 -- 2026}
+                    \resumeNestedItemListStart
+                        \resumeItem{Shipped launch-blocking fixes for Amazon's annual internal developer survey ($\sim$100K responses a year from $\sim$180K eligible employees), including a report cache that showed stale cross-year results, download links that broke after 15 minutes (now generated at click time), and an acknowledgment banner bypassable with browser tools (content now delivered only after acknowledgment).}
+                        \resumeItem{Hardened security and auditability with dual-identity logging for admin impersonation, front- and back-end input limits, and integration tests for the query limiter that caps how many managers' results a user can view, covering edge cases from a past incident review.}
+                        \resumeItem{Added each visitor's org leadership chain to usage logs and backfilled historical logs into the data lake, and fixed broken log configuration across dozens of API endpoints that was polluting CloudWatch.}
+                        \resumeItem{Served as on-call for the platform, triaging high-severity security alerts for query-limit bypasses, adding page-load and asset canaries, and retiring obsolete monitors, supporting a 2026 launch that peaked at 513 requests per second with zero throttling and sub-0.23s p99 latency.}
+                    \resumeNestedItemListEnd
+                \resumeNestedProjectHeading
+                    {\textbf{Alexa Kids Mode} (React Native, Kotlin, TypeScript)}{2024}
+                    \resumeNestedItemListStart
+                        \resumeItem{Built Kids Mode for Alexa's smart-display home screen on a 20+ engineer team, using native Kotlin modules and TypeScript to create a device mode for the app, a shared kids-session hook, and a home-screen lock triggered by child voice and camera recognition that restricts notifications, sharing, feedback, and the Notification Center.}
+                    \resumeNestedItemListEnd
+            \resumeNestedListEnd
+        \vspace{2pt}
+        \resumeSubheading
+            {\href{https://gvsc.devcom.army.mil}{U.S. Army DEVCOM Ground Vehicle Systems Center}}{05/2024 -- 07/2024}
+            {Software Engineer Intern}{Warren, MI, USA}
+            \resumeItemListStart
+                \resumeItem{Designed databases for Jira tickets and hardware using MagicDraw \& Excel.}
+                \resumeItem{Created Python scripts to parse thousands of CSVs to update integrated networks in Jira.}
+            \resumeItemListEnd
+        \vspace{3pt}
+        \resumeSubheading
+            {\href{https://maditaylorphoto.com}{Madi Taylor Photo}}{06/2022 -- 07/2024}
+            {Full Stack Developer Intern}{Traverse City, MI, USA}
+            \resumeItemListStart
+                \resumeItem{Developed and maintained the corporate website, crafting a cohesive user interface with HTML, CSS, and JavaScript.}
+                \resumeItem{Implemented back-end payment solutions and form validation to streamline user transactions.}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{-0.9em}
 
 %-----------RESEARCH EXPERIENCE-----------
 \section{Research Experience}
@@ -158,10 +248,9 @@
             {\href{https://sites.lsa.umich.edu/polklab/}{Polk Lab} | \textit{University of Michigan}}{09/2024 -- 06/2025}
             {Computational Neuroscience Research Assistant}{Ann Arbor, MI, USA}
             \resumeItemListStart
-                \resumeItem{Processed fMRI data using FS-FAST and Makefiles to study age-related neural dedifferentiation and its effects on neurocognition in healthy aging and Alzheimer's disease.}
-                \resumeItem{Contributed to machine learning workflows measuring how different languages affected neural distinctiveness in the human brain, using speech-versus-background-noise separation to support the analysis, and connecting computational models with human-like auditory processing.}
+                \resumeItem{Processed fMRI data using FS-FAST, MATLAB, and Makefiles to study age-related neural dedifferentiation and its effects on neurocognition in healthy aging and Alzheimer's disease.}
+                \resumeItem{Contributed to machine learning workflows modeling neural distinctiveness and separating background noise from spoken language, connecting computational models with human-like auditory processing.}
                 \resumeItem{Built Python data-processing tools with Prof. Thad Polk for CSV datasets with 1,000+ columns, including wildcard column filtering, demographic parsing, node-hierarchy operations, and reproducible row filtration.}
-                \resumeItem{Used MATLAB, Python, Git, and structured research workflows to support computational neuroscience analysis and data management.}
             \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -169,92 +258,47 @@
 \section{Selected Projects}
     \resumeSubHeadingListStart
         \resumeProjectHeading
-            {\textbf{\href{https://aethom00.github.io/EECS_442_Final_Project.pdf}{\textbf{Geoguessr AI}}, Computer Vision}}{2023 -- 2024} % 2024
+            {\textbf{\href{https://aethom00.github.io/EECS_442_Final_Project.pdf}{\textbf{GeoGuessr AI}}, Computer Vision (Python, PyTorch)}}{2023 -- 2024}
             \resumeItemListStart
-                % \resumeItem{Crafted a modified ResNet-50 architecture that accurately identifies U.S. geographic locations from images, overcoming lighting and seasonal variations. Through fine-tuning with a dataset of 61,000 images and innovative custom layers and a unique Haversine distance-based loss function, we achieved an accuracy of roughly 90\%.}
-                \resumeItem{Designed and implemented a modified ResNet-50 architecture for geographic location identification from images.}
-                \resumeItem{Fine-tuned the model using 61,000 images, addressing challenges related to lighting and seasonal variations.}
-                \resumeItem{Achieved approximately 90\% accuracy in predicting U.S. geographic locations from visual data.}
+                \resumeItem{Designed a modified ResNet-50 architecture to identify U.S. locations from images, fine-tuned on 61,000 images to handle lighting and seasonal variation.}
+                \resumeItem{Achieved $\sim$90\% state-level accuracy in predicting U.S. locations from images.}
             \resumeItemListEnd
         \resumeProjectHeading
-            {\textbf{\href{https://aethom00.github.io/485_p5}{Google Search Engine}, Web Systems}}{2024} % 2024
-            \resumeItemListStart
-                % \resumeItem{Engineered a scalable search engine similar to Google. Our approach utilized a segmented inverted index implemented through MapReduce programs, a REST API for search results, tf-idf for text analysis, PageRank for link analysis, and a user interface to interact with the engine.}
-                \resumeItem{Engineered a scalable search engine leveraging a segmented inverted index implemented with MapReduce for efficient data processing.}
-                \resumeItem{Integrated tf-idf for text analysis and PageRank for link analysis to improve the relevance of search results.}
-                \resumeItem{Developed a REST API to deliver fast and accessible search query results.}
-                \resumeItem{Designed and implemented a user-friendly interface for seamless interaction with the search engine.}
-            \resumeItemListEnd
-        \resumeProjectHeading
-            {\textbf{\href{https://aethom00.github.io/498_p2}{Study Group Coordinator}, Quantum Computing}}{2024} % 2024
-            \resumeItemListStart
-                % \resumeItem{Developed a Study Group Scheduler using Grover's algorithm and quantum counting to efficiently form study groups under specific CNF constraints. I created a Bitflip Oracle and a Phase Oracle to transform CNF constraints into quantum operations, implemented Grover's algorithm for solution optimization, and engineered a quantum counting circuit to estimate feasible solutions.}
-                \resumeItem{Designed and developed a Study Group Scheduler with Quantum algorithms leveraging Grover's algorithm for efficient group formation under CNF constraints.}
-                \resumeItem{Created and implemented Bitflip and Phase Oracles to translate CNF constraints into quantum operations.}
-                \resumeItem{Engineered a quantum counting circuit to estimate the number of feasible solutions for optimal scheduling.}
-                \resumeItem{Utilized quantum algorithms to optimize solution search, showcasing advanced problem-solving techniques in quantum computing.}
-            \resumeItemListEnd
-        \resumeProjectHeading
-            {\textbf{Virtual Memory Pager, Operating Systems}}{2025}
+            {\textbf{Virtual Memory Pager, Operating Systems (C++)}}{2025}
             \resumeItemListStart
                 \resumeItem{Built a virtual-memory pager managing per-process arenas, page tables, physical frames, swap-backed pages, and shared file-backed mappings.}
                 \resumeItem{Implemented page-fault handling, copy-on-write behavior, dirty/reference tracking, swap allocation, file-block sharing, eviction, and a clock-style page replacement policy.}
             \resumeItemListEnd
         \resumeProjectHeading
-            {\textbf{Networked File Server, Operating Systems}}{2025}
+            {\textbf{Networked File Server, Operating Systems (C++)}}{2025}
             \resumeItemListStart
                 \resumeItem{Implemented a socket-based network file server supporting read, write, create, and delete operations over a block-based disk abstraction.}
                 \resumeItem{Designed validation and concurrency logic for ownership, paths, users, permissions, capacity limits, shared/exclusive locks, threaded request handling, and safe cleanup.}
             \resumeItemListEnd
         \resumeProjectHeading
-            {\textbf{\href{https://github.com/aethom00/ECE_553_Final_Project}{Invariant Learning Experiments}, Machine Learning}}{2025}
+            {\textbf{\href{https://aethom00.github.io/485_p5}{Search Engine (PageRank + tf-idf)}, Web Systems (Python, Flask, MapReduce)}}{2024}
+            \resumeItemListStart
+                \resumeItem{Built a scalable search engine with a segmented inverted index generated by MapReduce, ranking results with tf-idf and PageRank.}
+                \resumeItem{Served results through a REST API and a web interface for querying the engine.}
+            \resumeItemListEnd
+        \resumeProjectHeading
+            {\textbf{\href{https://github.com/aethom00/ECE_553_Final_Project}{Invariant Learning Experiments}, Machine Learning (Python, PyTorch)}}{2025}
             \resumeItemListStart
                 \resumeItem{Compared empirical risk minimization, invariant risk minimization, and IRM-Games under distribution shift across controlled experimental environments.}
                 \resumeItem{Evaluated model behavior on Colored MNIST, synthetic chain-equation data, and financial time-series settings with spurious correlations, trend regimes, and volatility shifts.}
             \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-%-----------PROFESSIONAL EXPERIENCE-----------
-\section{Professional Experience}
-    \resumeSubHeadingListStart
-        \resumeSubheading
-            {\href{https://aws.amazon.com}{Amazon Web Services}}{06/2025 -- Present}
-            {Software Development Engineer I}{New York, NY, USA}
+        \resumeProjectHeading
+            {\textbf{\href{https://aethom00.github.io/498_p2}{Study Group Coordinator}, Quantum Computing (Python, Qiskit)}}{2024}
             \resumeItemListStart
-                \resumeItem{Build developer-insights platforms for software delivery health, observability, and engineering analytics across large-scale internal software systems as part of a 12+ person AWS team.}
-                \resumeItem{Design and operate AWS data pipelines using Python, S3, Glue, Athena, CloudWatch, and infrastructure-as-code workflows for analytics and reporting.}
-                \resumeItem{Develop privacy-aware data availability and access-control validation, including integration tests for row-level and column-level security across analytics datasets.}
-                \resumeItem{Designed AI-assisted engineering automation that coordinates task intake, code generation, code review lifecycle management, reliability checks, and operational observability.}
-                \resumeItem{Support production operations through canary checks, alarms, dashboarding, bug investigation, on-call readiness, and incident-driven reliability improvements.}
-                \resumeItem{Managed Amazon company-wide employee data for 100,000s of employees as part of a 10-engineer team, including collection, processing, and executive-level inferences.}
-            \resumeItemListEnd
-        \resumeSubheading
-            {\href{https://www.amazon.com}{Amazon}}{09/2024 -- 11/2024}
-            {Software Development Engineer Intern}{Boston, MA, USA}
-            \resumeItemListStart
-                \resumeItem{Worked on Alexa endpoint experiences, designing, testing, and optimizing customer-facing device functionality with a team of more than 20 engineers.}
-                \resumeItem{Implemented software features using React Native, Kotlin, TypeScript, and related technologies that shipped into Alexa+, applying production engineering and responsive design practices.}
-            \resumeItemListEnd
-        \resumeSubheading
-            {\href{https://gvsc.devcom.army.mil}{Ground Vehicle Systems Center}}{05/2024 -- 07/2024}
-            {Software Development Intern}{Warren, MI, USA}
-            \resumeItemListStart
-                \resumeItem{Leveraged MagicDraw \& Excel to design databases for Jira tickets and hardware, leading to improved efficiency.}
-                \resumeItem{Created Python scripts to parse large csvs with 1000s of datapoints to update integrated networks in Jira.}
-            \resumeItemListEnd
-        \resumeSubheading
-            {\href{https://maditaylorphoto.com}{Madi Taylor Photo}}{06/2022 -- 07/2024}
-            {Full Stack Developer}{Traverse City, MI, USA}
-            \resumeItemListStart
-                \resumeItem{Developed and maintained the corporate website, crafting a cohesive user interface with HTML, CSS, and JS.}
-                \resumeItem{Implemented robust back-end payment solutions and form validation to streamline user transactions.}
+                \resumeItem{Built a study-group scheduler using Grover's algorithm, with Bitflip and Phase Oracles that translate CNF constraints into quantum operations.}
+                \resumeItem{Engineered a quantum counting circuit to estimate the number of feasible groupings before search.}
             \resumeItemListEnd
     \resumeSubHeadingListEnd
 
 %-----------Papers-----------
 \section{Selected Papers}
     \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l l}
-        \href{https://aethom00.github.io/EECS_442_Final_Project.pdf}{\textbf{Geoguessr AI}: A Look into AI Geolocation Accuracy} & 2024 \\
+        \href{https://aethom00.github.io/EECS_442_Final_Project.pdf}{\textbf{GeoGuessr AI}: A Look into AI Geolocation Accuracy} & 2024 \\
     \end{tabular*}
 
 %-----------Teaching / Mentoring-----------
@@ -267,9 +311,10 @@
                 \resumeItem{Led university computer science study groups ranging from approximately 4--20 students, coordinating review sessions around programming, algorithms, systems, and theory coursework.}
             \resumeItemListEnd
         \resumeProjectHeading
-            {\textbf{Engineering Onboarding}}{Amazon}
+            {\textbf{Engineering Mentoring \& Onboarding}}{Amazon}
             \resumeItemListStart
-                \resumeItem{Onboarded 2 new graduate engineers into team codebases, operational practices, software delivery workflows, and engineering standards.}
+                \resumeItem{Mentored and onboarded 3 new-graduate engineers and 1 intern into team codebases, operational practices, software delivery workflows, and engineering standards.}
+                \resumeItem{Onboarded 3 senior leaders and 2 Finance staff onto AI-assisted data tooling so they could run their own analyses.}
             \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -277,14 +322,16 @@
 \section{Technical Skills}
     \begin{itemize}[leftmargin=0.15in, label={}]
         \small{\item{
-            \textbf{Coding Languages}{: ARM, C/C++, CSS, HTML, Java, JavaScript, Kotlin, LaTeX, MATLAB, Python, SQL, TypeScript} \\
-            \textbf{Cloud \& Data}{: AWS, Lambda, S3, Glue, Athena, Redshift, CloudWatch, CDK} \\
+            \textbf{Languages}{: Python, SQL, Java, TypeScript, JavaScript, Kotlin, Ruby, C/C++, R, MATLAB, Bash, ARM Assembly, HTML, CSS, LaTeX} \\
+            \textbf{Data Engineering}{: Apache Spark (PySpark), Apache Airflow (MWAA), dbt, Apache Iceberg, medallion architecture (bronze/silver/gold), data reconciliation \& quality testing, backfills} \\
+            \textbf{AWS}{: Redshift (incl. Spectrum), Athena, Glue, S3, Lake Formation, DynamoDB (Streams), Lambda, ECS Fargate, EventBridge, SNS, CloudWatch, IAM, KMS, VPC/PrivateLink, CDK, CloudFormation, QuickSight} \\
+            \textbf{AI \& Agents}{: Amazon Bedrock, Claude Code, Strands Agents SDK, Model Context Protocol (MCP), autonomous coding agents, agent context engineering, LLM token \& cost modeling} \\
             \textbf{AI/ML \& Research}{: Computer vision, machine learning, neural data analysis, mapping algorithms, PyTorch, Keras, TensorFlow} \\
-            \textbf{Developer Tools}{: Git, VSCode, CI/CD pipelines} \\
-            \textbf{Engineering \& Mapping Tools}{: AutoCAD, ArcGIS, Excel, Jira, MagicDraw} \\
-            \textbf{Frameworks}{: Flask, React, React Native} \\
-            \textbf{Libraries}{: Jinja, NumPy, Pandas, Qiskit} \\
-            \textbf{Operating Systems}{: Mac, Windows} \\
+            \textbf{Security \& Observability}{: Least-privilege access design, row/column-level security, PII governance, OpenTelemetry, CloudWatch Logs Insights, alarms \& canaries} \\
+            \textbf{Frameworks \& Libraries}{: React, React Native, Ruby on Rails, Flask, Jinja, NumPy, pandas, pytest, Qiskit, Smithy} \\
+            \textbf{Developer Tools}{: Git, VS Code, CI/CD pipelines, Jira} \\
+            \textbf{Engineering \& Mapping Tools}{: AutoCAD, ArcGIS, Excel, MagicDraw} \\
+            \textbf{Operating Systems}{: Linux, macOS, Windows} \\
         }}
     \end{itemize}
 
@@ -292,9 +339,10 @@
 \section{Certifications}
     \small{
         \begin{tabularx}{\textwidth}{@{}X r@{}}
-            \href{https://www.linkedin.com/in/aethom/overlay/Certifications/700791707/treasury?profileId=ACoAADN5bTEB18k0yztAXyUopICM-9S8EoTbpdo}{\textbf{Engineering Across Cultures}}: University of Michigan College of Engineering & 02/2024 \\
-            \href{https://www.coursera.org/account/accomplishments/certificate/4S2MW9LSCTJC}{\textbf{Understanding and Visualizing Data with Python}}: Coursera & 08/2023 \\
-            \href{https://www.coursera.org/account/accomplishments/certificate/G8BQCKNRNECB}{\textbf{Advanced Styling with Responsive Design}}: Coursera & 08/2023 \\
+            \textbf{Cybersecurity for Professionals (in progress)}, Stanford University & 12/2026 -- Present \\
+            \href{https://www.linkedin.com/in/aethom/overlay/Certifications/700791707/treasury?profileId=ACoAADN5bTEB18k0yztAXyUopICM-9S8EoTbpdo}{\textbf{Engineering Across Cultures}}, University of Michigan College of Engineering & 02/2024 \\
+            \href{https://www.coursera.org/account/accomplishments/certificate/4S2MW9LSCTJC}{\textbf{Understanding and Visualizing Data with Python}}, Coursera & 08/2023 \\
+            \href{https://www.coursera.org/account/accomplishments/certificate/G8BQCKNRNECB}{\textbf{Advanced Styling with Responsive Design}}, Coursera & 08/2023 \\
         \end{tabularx}
     }
 
@@ -302,23 +350,10 @@
 \section{Selected Scholarships \& Honors}
     \small{
         \begin{tabularx}{\textwidth}{@{}X@{}}
-            \textbf{Scholarships}: Mary Sue and Kenneth Coleman Student Scholarship; Michigan Regents Merit Scholarship; Riopelle/Dowden Technical Award; Robert Paul Dost Award; Ernest B. Isaacsen Award; Guy M. Wilson Award; Marilla Church of the Brethren Scholarship \\
-            \textbf{Academic Honors}: Dean's List, University of Michigan; Dean's List, Northwestern Michigan College \\
+            \textbf{Scholarships}: Mary Sue and Kenneth Coleman Student Scholarship, Michigan Regents Merit Scholarship, Riopelle/Dowden Technical Award, Robert Paul Dost Award, Ernest B. Isaacsen Award, Guy M. Wilson Award, Marilla Church of the Brethren Scholarship \\
+            \textbf{Academic Honors}: Dean's List at the University of Michigan and Northwestern Michigan College \\
         \end{tabularx}
     }
-
-    % \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l l}
-    %     \textbf{University of Michigan Grant} & 2022, 2023, 2024 \\
-    %     \textbf{University of Michigan Dean's List} & 2022, 2023, 2024 \\
-    %     \textbf{Mary Sue and Kenneth Coleman Student Scholarship} & 2023 \\
-    %     \textbf{Michigan Regents Merit Scholarship} & 2022, 2023 \\
-    %     \textbf{Riopelle/Dowden Technical Award} & 2022 \\
-    %     \textbf{Robert Paul Dost Award} & 2022 \\
-    %     \textbf{Ernest B. Isaacsen Award} & 2022 \\
-    %     \textbf{Guy M. Wilson Award} & 2022 \\
-    %     \textbf{Marilla Church of the Brethren Scholarship} & 2022 \\
-    %     \textbf{Northwestern Michigan College Dean's List} & 2020, 2021, 2022 \\
-    % \end{tabular*}
 
 %-----------Languages-----------
 \section{Languages}
@@ -339,9 +374,9 @@
     \small {
         \begin{tabularx}{\textwidth}{@{}X@{\hspace{0.12in}}r@{}}
             \textbf{\href{https://mdst.club}{Michigan Data Science Team}} & 2024 \\
-            \textbf{\href{https://mcity.umich.edu/what-mcity-offers/for-students/michigander-scholars-program/}{University of Michigan EV \& Mobility Scholars}}: student program focused on electric vehicles, mobility systems, and transportation technology & 2023 -- 2025 \\
+            \textbf{\href{https://mcity.umich.edu/what-mcity-offers/for-students/michigander-scholars-program/}{University of Michigan EV \& Mobility Scholars}}, a student program focused on electric vehicles, mobility systems, and transportation technology & 2023 -- 2026 \\
             \textbf{\href{https://michhackers.com}{MHackers}} & 2022 -- 2024 \\
-            \textbf{\href{https://www.firstinspires.org}{First Robotics}} & 2021 -- 2022 \\
+            \textbf{\href{https://www.firstinspires.org}{FIRST Robotics}} & 2021 -- 2022 \\
         \end{tabularx}
     }
 
@@ -349,7 +384,7 @@
 \section{Volunteering \& Service}
     \small {
         \begin{tabularx}{\textwidth}{@{}X r@{}}
-            \textbf{\href{https://thekf.org}{The Kosciuszko Foundation}}: volunteer with a Polish-American foundation focused on education, cultural exchange, and community programming & 10/2025 -- Present \\
+            \textbf{\href{https://thekf.org}{The Kosciuszko Foundation}}, volunteering with a Polish-American foundation focused on education, cultural exchange, and community programming & 10/2025 -- Present \\
             \textbf{\href{https://www.nationalhonorsociety.org}{National Honor Society}} & 08/2021 -- 05/2022 \\
         \end{tabularx}
     }
@@ -359,20 +394,14 @@
     \begin{itemize}[leftmargin=0.15in, label={}]
         \small{
             \item{
-                \textbf{Artificial intelligence, backpacking, computer vision, geopolitics, hiking, machine learning, mapping algorithms, neuroscience, travel photography}
+                Backpacking, geopolitics, hiking, neuroscience, stock investing, travel photography
             }
         }
     \end{itemize}
 
 %-----------References-----------
 \section{References}
-    \small{
-        \begin{tabularx}{\textwidth}{@{}X@{\hspace{0.2in}}|@{\hspace{0.2in}}X@{}}
-            \textbf{\href{https://lsa.umich.edu/psych/people/faculty/tpolk.html}{Thad Polk}} & \textbf{\href{https://www.linkedin.com/in/jeremy-muldavin-549396a4/}{Jeremy Muldavin}} \\
-            Professor of Psychology, University of Michigan; Principal Investigator, Polk Lab & Mentor; Ph.D., University of Michigan; long-time researcher at MIT Lincoln Laboratory \\
-            Research supervisor for computational neuroscience work & Technical and research mentor \\
-        \end{tabularx}
-    }
+    \small{References available upon request.}
 
 %-------------------------------------------
 \end{document}

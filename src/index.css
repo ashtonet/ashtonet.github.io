@@ -4,7 +4,7 @@
 :root[data-theme="spring"] { --site-bg:#07100d; --panel:12,35,29; --panel-deep:7,22,20; --accent:#6ee7b7; --accent-a:#10b981; --accent-b:#c084fc; --accent-rgb:52,211,153; }
 :root[data-theme="summer"] { --site-bg:#0b1512; --panel:20,38,29; --panel-deep:11,25,20; --accent:#fde68a; --accent-a:#14b8a6; --accent-b:#eab308; --accent-rgb:234,179,8; }
 :root[data-theme="autumn"] { --site-bg:#130906; --panel:43,24,16; --panel-deep:27,13,10; --accent:#fbbf24; --accent-a:#f59e0b; --accent-b:#be123c; --accent-rgb:245,158,11; }
-:root[data-theme="winter"] { --site-bg:#050914; --panel:15,25,45; --panel-deep:8,14,30; --accent:#bae6fd; --accent-a:#38bdf8; --accent-b:#818cf8; --accent-rgb:125,211,252; }
+:root[data-theme="winter"] { --site-bg:#040a18; --panel:16,28,50; --panel-deep:8,15,32; --accent:#d6f1ff; --accent-a:#5fd4fb; --accent-b:#60a5fa; --accent-rgb:95,212,251; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: var(--site-bg); }
 body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--site-bg); overflow-x: hidden; }

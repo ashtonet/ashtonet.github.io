@@ -44,59 +44,113 @@ export const projects: Project[] = [
     description: `My team and I developed a scalable search engine similar to Google, using tf-idf for text analysis and PageRank for link analysis. We implemented a segmented inverted index through MapReduce programs, built a REST API for returning results, and designed the search interface. The project combined distributed systems, service-oriented architecture, parallel data processing, and full-stack development.`
   },
   {
-    title: 'Automated Engineering Agent',
-    languages: ['Python', 'AWS', 'TypeScript'],
+    title: 'Autonomous Coding Agent',
+    languages: ['Python', 'Strands', 'Bedrock', 'TypeScript', 'CDK', 'Fargate', 'DynamoDB'],
     categories: ['Python', 'Machine Learning', 'Web'],
     image: 'https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1800&q=80',
-    href: '#/projects/automated-engineering-agent',
-    date: '2025 - Present',
-    description: `A public-safe summary of an AWS developer-tooling project focused on automated engineering workflows. The system coordinates task intake, code generation, code-review lifecycle management, reliability checks, and operational observability while emphasizing privacy-aware data handling, validation, and production-readiness guardrails.`,
+    href: '#/projects/autonomous-coding-agent',
+    date: '2026',
+    description: `A public-safe summary of an AWS agent that carries already-specified engineering tasks to a reviewed code change. The design weighs four possible approaches and places the model only where the work is mechanical but varied, with every real guarantee enforced by deterministic code rather than prompting.`,
     caseStudy: {
       kicker: 'Internal developer tooling',
-      heading: 'Built around privacy, reviewability, and production readiness.',
+      heading: 'Deterministic guarantees around a model that never has the final word.',
       overview: [
-        `This project explores how an automated engineering workflow can move from a loosely scoped engineering request toward review-ready software work without removing the human engineer from the loop. The goal is not to replace judgment; it is to reduce repetitive coordination, preserve context, and make each step easier to inspect.`,
-        `The page is intentionally written at a public level. It describes the shape of the work: task intake, implementation planning, code-change orchestration, review lifecycle tracking, reliability checks, and operational visibility. Internal systems, proprietary implementation details, and confidential metrics are omitted.`,
+        `The model never chooses which tasks to work on, never opens the initial review, never merges, and never closes a task — those are all enforced in code, not by instruction. Empty changes are rejected automatically, and a human approves every merge.`,
+        `The system runs on event-driven infrastructure: Fargate workers triggered by EventBridge and SNS, DynamoDB state with atomic task claims and rollback, and Bedrock accessed over PrivateLink. A proof run carried a task to a published, review-ready code change in 48 minutes with every analyzer passing.`,
       ],
       highlights: [
         {
-          title: 'Task context',
-          description: 'Transforms engineering task information into structured plans, constraints, and reviewable work artifacts.',
+          title: 'Deterministic guardrails',
+          description: 'The model cannot self-assign, self-merge, or close its own work — those boundaries are enforced in code, not by instruction.',
         },
         {
-          title: 'Automation loop',
-          description: 'Coordinates implementation steps while keeping validation, traceability, and engineer oversight central to the workflow.',
+          title: 'Event-driven infrastructure',
+          description: 'Fargate workers triggered by EventBridge and SNS, with DynamoDB state, atomic task claims, and rollback.',
         },
         {
-          title: 'Review lifecycle',
-          description: 'Tracks work from task framing through code review so generated artifacts can be evaluated like normal engineering changes.',
+          title: 'Private model access',
+          description: 'Bedrock accessed over PrivateLink, keeping model calls off the public internet.',
         },
         {
-          title: 'Operational guardrails',
-          description: 'Emphasizes privacy-aware data handling, reliability checks, and production-readiness signals before work moves forward.',
+          title: 'Proven turnaround',
+          description: 'A proof run carried a task to a published, review-ready code change in 48 minutes with every analyzer passing.',
         },
       ],
       sections: [
         {
           title: 'What I focused on',
-          body: `My work centered on the connective tissue between automation output and production engineering practice: defining safe inputs, shaping useful outputs, validating intermediate results, and surfacing enough context for engineers to trust or reject a recommendation.`,
+          body: `My work centered on deciding exactly where a model should and shouldn't be trusted: weighing four possible architectures, then placing the model only where the work is mechanical but varied, and enforcing every safety-critical guarantee in deterministic code rather than relying on the model to behave.`,
           points: [
-            'Structured task intake so automation could reason from clear goals, constraints, and repository context.',
-            'Designed guardrails around what data could be used, persisted, or surfaced in generated artifacts.',
-            'Supported review-ready outputs that align with normal code-review and software-delivery workflows.',
-            'Added reliability and observability hooks so failures could be understood instead of hidden behind the automation layer.',
+            'Evaluated four candidate architectures before committing to an event-driven design built on Fargate, EventBridge, SNS, and DynamoDB.',
+            'Enforced task assignment, review-opening, merging, and task-closing entirely in code, with the model never making those calls itself.',
+            'Rejected empty or no-op changes automatically, and required human approval before any merge.',
+            'Routed all model calls through Bedrock over PrivateLink to keep them off the public internet.',
           ],
         },
         {
           title: 'Why it matters',
-          body: `Automation tools are only useful in serious engineering environments when they fit into the systems engineers already trust. This project treats automation as one component inside a larger delivery workflow, with human review, validation, and operational clarity as first-class requirements.`,
+          body: `An autonomous agent is only trustworthy in a real engineering environment if the things that must never go wrong are guaranteed by code, not by the model's judgment. This project treats the model as a narrow tool for mechanical-but-varied work, surrounded by deterministic guardrails engineers can actually rely on.`,
         },
         {
           title: 'Public-safe takeaway',
-          body: `The interesting engineering challenge is less about automating code changes and more about designing the surrounding system: how context is gathered, how plans become changes, how those changes are checked, and how people stay in control of the final decision.`,
+          body: `The hard part wasn't getting a model to write code — it was designing the surrounding system so that task selection, review, merging, and closure stay entirely under deterministic, human-approved control, while the model still moves real work forward end to end.`,
         },
       ],
     }
+  },
+  {
+    title: 'AI Efficiency Dashboard',
+    languages: ['SQL', 'dbt', 'Redshift', 'Airflow', 'QuickSight'],
+    categories: ['SQL', 'Data'],
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1800&q=80',
+    href: '#/projects/ai-efficiency-dashboard',
+    date: '2026',
+    description: `A public-safe summary of an AWS leadership-reporting project tracking AI tool usage and spend across the company. Scoped from an early four-visual prototype for senior leaders, the dashboard grew into 14 tables and views spanning a point-in-time organizational hierarchy, model-pricing data, and leader- and cohort-level spend facts, released to 2,000+ leaders and Finance staff. An audit of inherited cost data also surfaced and helped fix a token-counting error and a significant spend-reporting gap that had already reached leadership.`
+  },
+  {
+    title: 'AI Efficiency Agent',
+    languages: ['SQL', 'dbt', 'Spark', 'AWS Glue', 'Airflow'],
+    categories: ['SQL', 'Data'],
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1800&q=80',
+    href: '#/projects/ai-efficiency-agent',
+    date: '2026',
+    description: `A public-safe summary of the per-employee data layer behind an internal AI assistant that shows each of ~310K employees their own AI usage. Built nine Highly Confidential, self-only metrics — covering AI hours, internal spend, tokens, opportunity cost, and merged code changes — reconciled to the leadership dashboard with zero difference across 190T tokens. Also built the team's first backfill pipeline for Highly Confidential data and an isolated pre-production test pipeline that can never publish to production, so sensitive metric changes can be proven end to end before release.`
+  },
+  {
+    title: 'Data Lake Column-Level Privacy',
+    languages: ['Java', 'Smithy', 'DynamoDB', 'Athena', 'Redshift', 'Spark'],
+    categories: ['Java', 'Data'],
+    image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1800&q=80',
+    href: '#/projects/data-lake-column-level-privacy',
+    date: '2026',
+    description: `A public-safe summary of designing column-level privacy enforcement across a large data lake, covering 18 protected columns and roughly 13 datasets with hundreds of active subscriptions. The design removed a multi-week privacy review from the path for most data consumers, and the Audible team adopted it as the template for its own CLI telemetry design.`
+  },
+  {
+    title: 'Self-Service Data Access for Leadership',
+    languages: ['Python', 'Bash', 'SQL', 'Redshift', 'IAM', 'Claude Code'],
+    categories: ['Python', 'SQL', 'Data'],
+    image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1800&q=80',
+    href: '#/projects/self-service-data-access-for-leadership',
+    date: '2025 - 2026',
+    description: `A public-safe summary of a self-initiated project giving company leaders secure, natural-language access to their own data, after noticing their questions often passed through two or three people before reaching an engineer. Designed a read-only analyst role validated with 33 of 33 access-policy simulations, and built a query CLI with short-lived credentials and an AI assistant that writes SQL from a self-rebuilding catalog of 800+ official metrics and checks its own results against published values. Now used directly by Finance and a VP, who built his own AI spend tools on top of it.`
+  },
+  {
+    title: 'Tech Survey Platform',
+    languages: ['Ruby on Rails', 'JavaScript', 'AWS Lambda', 'CloudWatch', 'S3'],
+    categories: ['Web'],
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1800&q=80',
+    href: '#/projects/tech-survey-platform',
+    date: '2025 - 2026',
+    description: `A public-safe summary of shipping launch-blocking fixes for the company's annual internal developer survey, which collects around 100,000 responses a year from roughly 180,000 eligible employees. Fixes included a report cache that was showing stale cross-year results, download links that expired too quickly (now generated at the moment of each click), and an acknowledgment banner that could be bypassed with browser tools (content is now withheld until genuinely acknowledged). Also hardened security and auditability with dual-identity logging for admin impersonation and added each visitor's leadership chain to usage logs, supporting a launch that peaked at 513 requests per second with zero throttling and sub-0.23s p99 latency.`
+  },
+  {
+    title: 'Alexa Kids Mode',
+    languages: ['React Native', 'Kotlin', 'TypeScript'],
+    categories: ['Web'],
+    image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1800&q=80',
+    href: '#/projects/alexa-kids-mode',
+    date: '2024',
+    description: `Built Kids Mode for Alexa's smart-display home screen on a 20+ engineer team, using native Kotlin modules and TypeScript to create a dedicated device mode, a shared kids-session hook, and a home-screen lock triggered by child voice and camera recognition that restricts notifications, sharing, feedback, and the Notification Center.`
   },
   {
     title: 'Instagram Clone', languages: ['Python', 'React', 'Flask', 'SQL'], categories: ['Python', 'Web'], image: `${oldSite}/new_images/instagram_clone.png`, href: `${oldSite}/instagram`, date: 'Winter 2024',
@@ -285,7 +339,8 @@ export const getProjectSlug = (project: Project) => project.title
 
 const projectSlugAliases: Record<string, string> = {
   'study-group-coordinator': 'quantum-study-group-coordinator',
-  'ai-assisted-engineering-agent': 'automated-engineering-agent',
+  'ai-assisted-engineering-agent': 'autonomous-coding-agent',
+  'automated-engineering-agent': 'autonomous-coding-agent',
 }
 
 export const getProjectBySlug = (slug: string) => {
@@ -293,4 +348,4 @@ export const getProjectBySlug = (slug: string) => {
   return projects.find((project) => getProjectSlug(project) === canonicalSlug)
 }
 
-export const projectCategories = ['All', 'C/C++', 'Python', 'Web', 'Machine Learning', 'Assembly', 'MATLAB', 'Julia', 'Quantum', 'Cryptography', 'Algorithms', 'Optimization', 'XR']
+export const projectCategories = ['All', 'C/C++', 'Python', 'Java', 'SQL', 'Data', 'Web', 'Machine Learning', 'Assembly', 'MATLAB', 'Julia', 'Quantum', 'Cryptography', 'Algorithms', 'Optimization', 'XR']

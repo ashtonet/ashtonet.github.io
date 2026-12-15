@@ -4,7 +4,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { getProjectSlug, projectCategories, projects, type Project } from '../data/projects'
 
 const highlightedProjectTitles = [
-  'Automated Engineering Agent',
+  'Autonomous Coding Agent',
+  'AI Efficiency Dashboard',
+  'AI Efficiency Agent',
   'Geoguessr AI',
   'Search Engine',
   'Virtual Memory Pager',

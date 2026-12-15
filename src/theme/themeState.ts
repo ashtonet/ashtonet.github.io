@@ -10,7 +10,7 @@ export const themes: { id: Theme, label: string, colors: [string, string] }[] = 
   { id: 'spring', label: 'Spring', colors: ['#34d399', '#c084fc'] },
   { id: 'summer', label: 'Summer', colors: ['#22d3ee', '#fbbf24'] },
   { id: 'autumn', label: 'Autumn', colors: ['#f59e0b', '#be123c'] },
-  { id: 'winter', label: 'Winter', colors: ['#bae6fd', '#818cf8'] },
+  { id: 'winter', label: 'Winter', colors: ['#d6f1ff', '#60a5fa'] },
 ]
 
 export type ThemeContextValue = { theme: Theme, setTheme: (theme: Theme) => void }

@@ -206,8 +206,8 @@ export const projects: Project[] = [
     languages: ['Python', 'NumPy', 'PyTorch', 'yfinance'],
     categories: ['Python', 'Machine Learning', 'Optimization'],
     image: 'https://images.unsplash.com/photo-1644325349124-d1756b79dd42?auto=format&fit=crop&fm=jpg&q=80&w=1800',
-    href: 'https://github.com/aethom00/ECE_553_Final_Project',
-    reportUrl: 'https://github.com/aethom00/ECE_553_Final_Project',
+    href: 'https://github.com/ashtonet/ECE_553_Final_Project',
+    reportUrl: 'https://github.com/ashtonet/ECE_553_Final_Project',
     reportLabel: 'View GitHub repo',
     description: `An ECE 553 final project exploring invariant learning under distribution shift. The work compares empirical risk minimization, invariant risk minimization, and IRM-Games across Colored MNIST, synthetic chain-equation data, and financial time-series environments, using controlled spurious correlations, trend regimes, volatility settings, and factor-based experiments to evaluate when models learn stable causal signals instead of brittle shortcuts.`
   },

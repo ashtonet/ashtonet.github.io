@@ -89,7 +89,7 @@ export default function Projects({ featured = false }: { featured?: boolean }) {
       <div className="shell">
         <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div><div className="eyebrow">{featured ? 'Selected projects' : 'Highlighted projects'}</div><h2 className="section-title">{featured ? 'Ideas, made tangible.' : 'The strongest work up front.'}</h2><p className="section-copy">{featured ? 'A preview of work spanning intelligent systems, full-stack engineering, and low-level computing.' : 'A curated set of the projects that best represent my current software engineering, AI, systems, web, and research work.'}</p></div>
-          {featured ? <a href="#/projects" className="secondary-button w-fit">All projects <ArrowUpRight size={16} /></a> : <a href="https://github.com/aethom00" target="_blank" rel="noreferrer" className="secondary-button w-fit"><Code2 size={16} />GitHub archive</a>}
+          {featured ? <a href="#/projects" className="secondary-button w-fit">All projects <ArrowUpRight size={16} /></a> : <a href="https://github.com/ashtonet" target="_blank" rel="noreferrer" className="secondary-button w-fit"><Code2 size={16} />GitHub archive</a>}
         </div>
 
         {!featured && <div className="mt-9 space-y-4">

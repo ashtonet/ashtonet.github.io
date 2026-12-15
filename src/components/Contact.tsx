@@ -16,7 +16,7 @@ const linkGroups = [
     accent: 'from-cyan-300/70 to-blue-400/70',
     description: 'Code, professional context, and technical projects.',
     links: [
-      { icon: GitHubLogo, label: 'GitHub', value: '@aethom00', href: 'https://github.com/aethom00' },
+      { icon: GitHubLogo, label: 'GitHub', value: '@ashtonet', href: 'https://github.com/ashtonet' },
       { icon: LinkedInLogo, label: 'LinkedIn', value: '/in/aethom', href: 'https://www.linkedin.com/in/aethom' },
     ],
   },

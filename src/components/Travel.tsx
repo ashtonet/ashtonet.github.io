@@ -242,7 +242,7 @@ export default function Travel() {
   const markersRef = useRef(new Map<string, L.CircleMarker>())
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState<TravelPlace | null>(null)
-  const [travelView, setTravelView] = useState<TravelView>('atlas')
+  const [travelView, setTravelView] = useState<TravelView>('globe')
   const [visibleLayers, setVisibleLayers] = useState<Record<TravelKind, boolean>>({ lived: true, visited: true, country: true })
   const countryData = useCountryShapeData()
 

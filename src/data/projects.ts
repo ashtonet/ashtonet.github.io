@@ -162,7 +162,7 @@ export const projects: Project[] = [
     title: 'Camping Simulator',
     languages: ['Unreal Engine 5', 'VR'],
     categories: ['XR'],
-    image: '',
+    image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1800&q=80',
     href: `${oldSite}/campingSimulator/`,
     description: `A poly-art VR camping safety simulator that teaches real-world outdoor skills through hands-on interactions. Players can fish with motion controls, gather branches and build campfires, refill and use a canteen, store food safely away from bears, identify poison ivy, follow a park-ranger radio guide, and learn eco-friendly practices for preventing forest fires and protecting the campsite.`
   },

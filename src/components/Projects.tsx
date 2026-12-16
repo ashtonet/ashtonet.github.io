@@ -19,11 +19,22 @@ const homeFeaturedProjectTitles = [
 ]
 
 // Shown by default (not behind "See more projects") on the full Projects page.
+// Grouped: Amazon/professional work first, then academic/research, then personal/web.
 const highlightedProjectTitles = [
-  ...homeFeaturedProjectTitles,
+  'Autonomous Coding Agent',
+  'AI Efficiency Dashboard',
+  'AI Efficiency Agent',
   'Data Lake Column-Level Privacy',
   'Tech Survey Platform',
   'Alexa Kids Mode',
+  'Invariant Learning Experiments',
+  'Geoguessr AI',
+  'Quantum Study Group Coordinator',
+  'Search Engine',
+  'Virtual Memory Pager',
+  'Networked File Server',
+  'MadiTaylorPhoto Website',
+  'Personal Website',
 ]
 
 const highlightedProjectTitleSet = new Set(highlightedProjectTitles)

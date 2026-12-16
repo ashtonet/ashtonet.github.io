@@ -106,7 +106,7 @@ export const projects: Project[] = [
     title: 'AI Efficiency Agent',
     languages: ['SQL', 'dbt', 'Spark', 'AWS Glue', 'Airflow'],
     categories: ['SQL', 'Data'],
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1800&q=80',
+    image: 'https://images.unsplash.com/photo-1644088379091-d574269d422f?auto=format&fit=crop&w=1800&q=80',
     date: '2026',
     description: `A public-safe summary of the per-employee data layer behind an internal AI assistant that shows each of ~310K employees their own AI usage. Built nine Highly Confidential, self-only metrics — covering AI hours, internal spend, tokens, opportunity cost, and merged code changes — reconciled to the leadership dashboard with zero difference across 190T tokens. Also built the team's first backfill pipeline for Highly Confidential data and an isolated pre-production test pipeline that can never publish to production, so sensitive metric changes can be proven end to end before release.`
   },

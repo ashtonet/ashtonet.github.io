@@ -11,9 +11,9 @@ const skills = [
 ]
 
 const facts = [
-  { icon: Globe2, label: 'Travel', value: 'Visited 52 countries & territories' },
+  { icon: Globe2, label: 'Travel', value: 'Visited 52 countries & territories', href: '#/travel' },
   { icon: Mountain, label: 'Outdoors', value: 'Backpacking and hiking' },
-  { icon: Camera, label: 'Travel photography', value: 'Documenting the places and perspectives I find along the way' },
+  { icon: Camera, label: 'Travel photography', value: 'Personal travel photo archive', href: '#/timeline' },
   { icon: Languages, label: 'Languages', value: 'English (native), German (B1), Spanish (A2)' },
 ]
 
@@ -46,15 +46,26 @@ export default function About() {
         </div>
 
         <div className="mt-14 grid gap-3 md:grid-cols-2 lg:grid-cols-4">
-          {facts.map(({ icon: Icon, label, value }, index) => (
-            <motion.div key={label} initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .06 }} className="glass card flex items-center gap-4 p-5">
-              <div className="icon-box"><Icon size={18} /></div>
-              <div>
-                <div className="text-xs uppercase tracking-[.12em] text-slate-600">{label}</div>
-                <div className="mt-1 text-sm text-slate-200">{value}</div>
-              </div>
-            </motion.div>
-          ))}
+          {facts.map(({ icon: Icon, label, value, href }, index) => {
+            const MotionTag = href ? motion.a : motion.div
+            return (
+              <MotionTag
+                key={label}
+                {...(href ? { href } : {})}
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * .06 }}
+                className={`glass card flex items-center gap-4 p-5${href ? ' transition hover:border-white/20' : ''}`}
+              >
+                <div className="icon-box"><Icon size={18} /></div>
+                <div>
+                  <div className="text-xs uppercase tracking-[.12em] text-slate-600">{label}</div>
+                  <div className="mt-1 text-sm text-slate-200">{value}</div>
+                </div>
+              </MotionTag>
+            )
+          })}
         </div>
 
         <div className="mt-20">

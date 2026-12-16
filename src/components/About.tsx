@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowUpRight, BrainCircuit, Camera, Code2, Database, Globe2, Languages, Map, Mountain, Users } from 'lucide-react'
+import { ArrowUpRight, BookOpen, BrainCircuit, Camera, Code2, Database, Globe2, Languages, Map, Mountain, Users } from 'lucide-react'
 
 const skills = [
   { icon: Code2, title: 'Software Engineering', text: 'Building production software with Python, React, APIs, automation, data pipelines, and reliability-focused engineering practices.' },
@@ -22,6 +22,25 @@ const activities = [
   { name: 'University of Michigan EV & Mobility Scholars', date: '2023 — 2026', href: 'https://mcity.umich.edu/what-mcity-offers/for-students/michigander-scholars-program/', note: 'A student program focused on electric vehicles, mobility systems, and transportation technology.' },
   { name: 'MHackers', date: '2022 — 2024', href: 'https://michhackers.com' },
   { name: 'FIRST Robotics', date: '2021 — 2022', href: 'https://www.firstinspires.org' },
+]
+
+const teaching = [
+  {
+    name: 'Peer Tutoring and Study Group Leadership',
+    org: 'University of Michigan',
+    bullets: [
+      'Tutored peers in mathematics, computer science, and related technical coursework, supporting problem solving, conceptual review, and exam preparation.',
+      'Led university computer science study groups ranging from approximately 4–20 students, coordinating review sessions around programming, algorithms, systems, and theory coursework.',
+    ],
+  },
+  {
+    name: 'Engineering Mentoring & Onboarding',
+    org: 'Amazon',
+    bullets: [
+      'Mentored and onboarded 3 new-graduate engineers and 1 intern into team codebases, operational practices, software delivery workflows, and engineering standards.',
+      'Onboarded 3 senior leaders and 2 Finance staff onto AI-assisted data tooling so they could run their own analyses.',
+    ],
+  },
 ]
 
 export default function About() {
@@ -95,6 +114,25 @@ export default function About() {
                   </div>
                   <p className="mt-1 text-sm text-slate-500">{item.date}</p>
                   {item.note && <p className="mt-2 text-sm leading-6 text-slate-500">{item.note}</p>}
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-20">
+          <div className="eyebrow">Teaching & mentoring</div>
+          <h3 className="mt-3 text-3xl font-semibold tracking-[-.04em] text-white">Helping others get unstuck.</h3>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {teaching.map((item, index) => (
+              <motion.div key={item.name} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .05 }} className="glass card flex items-start gap-4 p-5">
+                <div className="icon-box shrink-0"><BookOpen size={17} /></div>
+                <div className="min-w-0">
+                  <div className="font-semibold text-white">{item.name}</div>
+                  <p className="mt-1 text-sm text-slate-500">{item.org}</p>
+                  <ul className="mt-3 space-y-2">
+                    {item.bullets.map((bullet) => <li key={bullet} className="flex gap-2.5 text-sm leading-6 text-slate-400"><span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-slate-600" />{bullet}</li>)}
+                  </ul>
                 </div>
               </motion.div>
             ))}

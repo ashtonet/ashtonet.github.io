@@ -138,7 +138,7 @@ export const projects: Project[] = [
     title: 'Alexa Kids Mode',
     languages: ['React Native', 'Kotlin', 'TypeScript'],
     categories: ['Web'],
-    image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1800&q=80',
+    image: 'https://images.unsplash.com/photo-1497169132349-e201761db064?auto=format&fit=crop&w=1800&q=80',
     href: '#/projects/alexa-kids-mode',
     date: '2024',
     description: `Built Kids Mode for Alexa's smart-display home screen on a 20+ engineer team, using native Kotlin modules and TypeScript to create a dedicated device mode, a shared kids-session hook, and a home-screen lock triggered by child voice and camera recognition that restricts notifications, sharing, feedback, and the Notification Center.`

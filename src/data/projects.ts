@@ -129,7 +129,7 @@ export const projects: Project[] = [
     title: 'Tech Survey Platform',
     languages: ['Ruby on Rails', 'JavaScript', 'AWS Lambda', 'CloudWatch', 'S3'],
     categories: ['Web'],
-    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1800&q=80',
+    image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=80',
     href: '#/projects/tech-survey-platform',
     date: '2025 - 2026',
     description: `A public-safe summary of shipping launch-blocking fixes for the company's annual internal developer survey, which collects around 100,000 responses a year from roughly 180,000 eligible employees. Fixes included a report cache that was showing stale cross-year results, download links that expired too quickly (now generated at the moment of each click), and an acknowledgment banner that could be bypassed with browser tools (content is now withheld until genuinely acknowledged). Also hardened security and auditability with dual-identity logging for admin impersonation and added each visitor's leadership chain to usage logs, supporting a launch that peaked at 513 requests per second with zero throttling and sub-0.23s p99 latency.`

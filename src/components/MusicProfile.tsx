@@ -160,7 +160,7 @@ export default function MusicProfile() {
         <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .2 }} className="relative overflow-hidden rounded-[1.35rem] border border-rose-400/15 bg-[#0b0710] shadow-[0_30px_100px_rgba(0,0,0,.35)] sm:rounded-[2rem]">
           <div className="grid md:grid-cols-[.78fr_1.22fr]">
             <div className="relative min-h-[21rem] overflow-hidden bg-gradient-to-br from-[#fa2d65] via-[#b82891] to-[#5a32a3] p-5 sm:min-h-80 sm:p-10 md:min-h-[29rem]">
-              {leadTrack?.image && <img src={leadTrack.image} alt="" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-45 blur-2xl" />}
+              {leadTrack?.image && <img src={leadTrack.image} alt="" loading="lazy" decoding="async" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-45 blur-2xl" />}
               <div className="absolute inset-0 bg-gradient-to-b from-black/5 via-black/10 to-black/55" />
               <div className="relative flex min-h-[17.5rem] flex-col justify-between sm:min-h-[17rem] md:min-h-[24rem]">
                 <div className="flex items-center justify-between gap-3 text-xs font-semibold uppercase tracking-[.18em] text-white/80">
@@ -175,7 +175,7 @@ export default function MusicProfile() {
                 </div>
                 <div>
                   {leadTrack?.image && <div className="relative mb-4 w-fit sm:mb-6">
-                    <a href={leadTrack.url} target="_blank" rel="noreferrer"><img src={leadTrack.image} alt={`${leadTrack.name} artwork`} className="h-24 w-24 rounded-xl object-cover shadow-2xl ring-1 ring-white/20 transition hover:scale-[1.03] sm:h-28 sm:w-28 sm:rounded-2xl" /></a>
+                    <a href={leadTrack.url} target="_blank" rel="noreferrer"><img src={leadTrack.image} alt={`${leadTrack.name} artwork`} loading="lazy" decoding="async" className="h-24 w-24 rounded-xl object-cover shadow-2xl ring-1 ring-white/20 transition hover:scale-[1.03] sm:h-28 sm:w-28 sm:rounded-2xl" /></a>
                     <a href={leadTrack.url} target="_blank" rel="noreferrer" aria-label={`Open ${leadTrack.name} on Apple Music`} className="absolute -bottom-2 -right-2 z-10 grid h-10 w-10 place-items-center rounded-full border border-white/25 bg-black/70 text-white shadow-xl backdrop-blur transition hover:scale-105 hover:bg-black/85"><ArrowUpRight size={16} /></a>
                   </div>}
                   <div className="flex h-10 items-end gap-1.5" aria-hidden="true">{bars.map((height, index) => <span key={index} className="music-bar w-1.5 rounded-full bg-white/85" style={{ height, animationDelay: `${index * -.11}s` }} />)}</div>
@@ -194,7 +194,7 @@ export default function MusicProfile() {
 
                 {leadTrack && <div className="mt-6 flex items-center gap-3 rounded-2xl border border-white/[.08] bg-white/[.04] p-3 transition active:bg-white/[.08] lg:hidden">
                   <a href={leadTrack.url} target="_blank" rel="noreferrer" className="contents">
-                    {leadTrack.image ? <img src={leadTrack.image} alt="" className="h-14 w-14 shrink-0 rounded-xl object-cover" /> : <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-white/[.06]"><Music2 size={18} /></span>}
+                    {leadTrack.image ? <img src={leadTrack.image} alt="" loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-xl object-cover" /> : <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-white/[.06]"><Music2 size={18} /></span>}
                   </a>
                   <span className="min-w-0 flex-1"><span className="block text-[.62rem] font-semibold uppercase tracking-[.14em] text-rose-300">{leadTrack.nowPlaying ? 'Now playing' : 'Most recent'}</span><span className="mt-1 block truncate text-sm font-semibold text-white">{leadTrack.name}</span><span className="mt-0.5 block truncate text-xs text-slate-400">{leadTrack.artist}{leadTrack.album ? ` · ${leadTrack.album}` : ''}</span></span>
                   <a href={leadTrack.url} target="_blank" rel="noreferrer" aria-label={`Open ${leadTrack.name} on Apple Music`} className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/10 bg-white/[.06] text-white transition hover:bg-white/[.1]"><ArrowUpRight size={15} /></a>
@@ -205,7 +205,7 @@ export default function MusicProfile() {
                     <p className="text-[.68rem] font-semibold uppercase tracking-[.16em] text-slate-500">Recent tracks</p>
                     <div className="mt-3 space-y-2">{data.tracks.slice(leadTrack?.nowPlaying ? 1 : 0, 4).map((track) => <div key={`${track.name}-${track.artist}`} className="group flex items-center gap-3 rounded-xl p-2 transition hover:bg-white/[.05]">
                       <a href={track.url} target="_blank" rel="noreferrer" className="contents">
-                        {track.image ? <img src={track.image} alt="" className="h-11 w-11 rounded-lg object-cover" /> : <span className="grid h-11 w-11 place-items-center rounded-lg bg-white/5"><Music2 size={16} /></span>}
+                        {track.image ? <img src={track.image} alt="" loading="lazy" decoding="async" className="h-11 w-11 rounded-lg object-cover" /> : <span className="grid h-11 w-11 place-items-center rounded-lg bg-white/5"><Music2 size={16} /></span>}
                         <span className="min-w-0 flex-1"><span className="block truncate text-sm font-medium text-slate-200 group-hover:text-white">{track.name}</span><span className="mt-1 block truncate text-xs text-slate-500">{track.artist}</span></span>
                       </a>
                       <a href={track.url} target="_blank" rel="noreferrer" aria-label={`Open ${track.name} on Apple Music`} className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-white/10 bg-white/[.04] text-slate-300 opacity-100 transition hover:bg-white/[.09] hover:text-white lg:opacity-0 lg:group-hover:opacity-100"><ArrowUpRight size={13} /></a>

@@ -2,19 +2,19 @@ import { AnimatePresence, motion, useScroll, useSpring, useTransform } from 'fra
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import About from './components/About'
-import Volunteering from './components/Volunteering'
-import Projects from './components/Projects'
-import Research from './components/Research'
-import ResumeCard from './components/ResumeCard'
-import Contact from './components/Contact'
 import Footer from './components/Footer'
-import ProjectDetail from './components/ProjectDetail'
-import MusicProfile from './components/MusicProfile'
 import AppleMusicDock from './components/AppleMusicDock'
 import SiteTranslator from './i18n/SiteTranslator'
 import { getProjectBySlug } from './data/projects'
 
+const About = lazy(() => import('./components/About'))
+const Volunteering = lazy(() => import('./components/Volunteering'))
+const Projects = lazy(() => import('./components/Projects'))
+const Research = lazy(() => import('./components/Research'))
+const ResumeCard = lazy(() => import('./components/ResumeCard'))
+const Contact = lazy(() => import('./components/Contact'))
+const ProjectDetail = lazy(() => import('./components/ProjectDetail'))
+const MusicProfile = lazy(() => import('./components/MusicProfile'))
 const Travel = lazy(() => import('./components/Travel'))
 const HomeGlobeSection = lazy(() => import('./components/Travel').then((module) => ({ default: module.HomeGlobeSection })))
 const Experience = lazy(() => import('./components/Experience'))
@@ -47,17 +47,29 @@ function SectionFallback() {
 
 function PageContent({ page }: { page: Page }) {
   switch (page) {
-    case 'about': return <HomeAtmosphere><About /></HomeAtmosphere>
+    case 'about': return <HomeAtmosphere><Suspense fallback={<SectionFallback />}><About /></Suspense></HomeAtmosphere>
     case 'experience': return <Suspense fallback={<SectionFallback />}><Experience /></Suspense>
-    case 'volunteering': return <Volunteering />
+    case 'volunteering': return <Suspense fallback={<SectionFallback />}><Volunteering /></Suspense>
     case 'education': return <><Suspense fallback={<SectionFallback />}><Education /></Suspense><Suspense fallback={<SectionFallback />}><Timeline variant="education" /></Suspense></>
-    case 'projects': return <Projects />
-    case 'research': return <Research />
+    case 'projects': return <Suspense fallback={<SectionFallback />}><Projects /></Suspense>
+    case 'research': return <Suspense fallback={<SectionFallback />}><Research /></Suspense>
     case 'timeline': return <Suspense fallback={<SectionFallback />}><Timeline /></Suspense>
     case 'travel': return <Suspense fallback={<div className="grid min-h-[70vh] place-items-center text-sm text-slate-500">Loading travel atlas…</div>}><Travel /></Suspense>
-    case 'contact': return <><MusicProfile /><ResumeCard /><Contact /></>
+    case 'contact': return <><Suspense fallback={<SectionFallback />}><MusicProfile /></Suspense><Suspense fallback={<SectionFallback />}><ResumeCard /></Suspense><Suspense fallback={<SectionFallback />}><Contact /></Suspense></>
     case 'effects': return <Suspense fallback={<SectionFallback />}><VisualEffectsLab /></Suspense>
-    default: return <><Hero /><HomeAtmosphere><About /><Projects featured /><Research /><Volunteering /><LazyHomeGlobeSection /><MusicProfile /><ResumeCard /><Contact /></HomeAtmosphere></>
+    default: return <>
+      <Hero />
+      <HomeAtmosphere>
+        <Suspense fallback={<SectionFallback />}><About /></Suspense>
+        <Suspense fallback={<SectionFallback />}><Projects featured /></Suspense>
+        <Suspense fallback={<SectionFallback />}><Research /></Suspense>
+        <Suspense fallback={<SectionFallback />}><Volunteering /></Suspense>
+        <LazyHomeGlobeSection />
+        <Suspense fallback={<SectionFallback />}><MusicProfile /></Suspense>
+        <Suspense fallback={<SectionFallback />}><ResumeCard /></Suspense>
+        <Suspense fallback={<SectionFallback />}><Contact /></Suspense>
+      </HomeAtmosphere>
+    </>
   }
 }
 
@@ -182,7 +194,7 @@ export default function App() {
       <main id="main" tabIndex={-1}>
         <AnimatePresence mode="wait">
           <motion.div key={projectSlug ?? page} className={page === 'home' ? '' : 'page-view'} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: .3 }}>
-            {projectSlug && getProjectBySlug(projectSlug) ? <ProjectDetail project={getProjectBySlug(projectSlug)!} /> : <PageContent page={page} />}
+            {projectSlug && getProjectBySlug(projectSlug) ? <Suspense fallback={<SectionFallback />}><ProjectDetail project={getProjectBySlug(projectSlug)!} /></Suspense> : <PageContent page={page} />}
           </motion.div>
         </AnimatePresence>
       </main>

@@ -5,7 +5,7 @@ const skills = [
   { icon: Code2, title: 'Software Engineering', text: 'Building production software with Python, React, APIs, automation, data pipelines, and reliability-focused engineering practices.' },
   { icon: BrainCircuit, title: 'Machine Learning', text: 'Training and evaluating models with Python, TensorFlow, Keras, optimization methods, and experiment-driven workflows.' },
   { icon: Camera, title: 'Computer Vision', text: 'Working with image-based models, visual datasets, ResNet-style architectures, geolocation tasks, and perception-focused research.' },
-  { icon: Database, title: 'Systems & Algorithms', text: 'Designing lower-level projects around C/C++, virtual memory, file servers, threading, graph search, and performance.' },
+  { icon: Database, title: 'Data Engineering', text: 'Building data pipelines and models with SQL, dbt, Spark, Airflow, and Redshift, from ingestion through to reporting.' },
   { icon: Globe2, title: 'Geography', text: 'A lifelong interest in countries, territories, capitals, flags, borders, and the human context behind places.' },
   { icon: Map, title: 'Mapping', text: 'Building and thinking through map interfaces, globes, spatial data, coordinates, routes, and geolocation systems.' },
 ]
@@ -89,7 +89,7 @@ export default function About() {
 
         <div className="mt-20">
           <div className="eyebrow">Skills & interests</div>
-          <h3 className="mt-3 text-3xl font-semibold tracking-[-.04em] text-white">A broad technical toolkit.</h3>
+          <h3 className="mt-3 text-3xl font-semibold tracking-[-.04em] text-white">Core skills and tools.</h3>
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {skills.map(({ icon: Icon, title, text }, index) => (
               <motion.article key={title} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .05 }} className="glass card p-5">

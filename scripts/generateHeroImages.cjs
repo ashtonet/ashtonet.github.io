@@ -12,18 +12,27 @@ const formatLabel = (fileName) => fileName
   .trim()
   .toUpperCase()
 
+// Home page uses the "-web" sibling folders (compressed copies) so the hero
+// rotation stays light; the original, full-quality folders are kept as-is
+// for the Photo Timeline page, which links to them directly.
 const readHeroFolder = (folder, position) => {
   const fullPath = path.join(imageRoot, folder)
   if (!fs.existsSync(fullPath)) return []
 
+  const webFolder = `${folder}-web`
+  const webFullPath = path.join(imageRoot, webFolder)
+
   return fs.readdirSync(fullPath, { withFileTypes: true })
     .filter((entry) => entry.isFile())
     .filter((entry) => supportedExtensions.has(path.extname(entry.name).toLowerCase()))
-    .map((entry) => ({
-      src: `/images/${folder}/${entry.name}`,
-      label: formatLabel(entry.name),
-      position,
-    }))
+    .map((entry) => {
+      const hasWebCopy = fs.existsSync(path.join(webFullPath, entry.name))
+      return {
+        src: `/images/${hasWebCopy ? webFolder : folder}/${entry.name}`,
+        label: formatLabel(entry.name),
+        position,
+      }
+    })
     .sort((a, b) => a.label.localeCompare(b.label))
 }
 

@@ -5,72 +5,72 @@ export type HeroImage = { src: string, label: string, position: string }
 
 export const landscapeHeroImages: HeroImage[] = [
   {
-    "src": "/images/hero-landscape/Downtown_Matsuyama.jpg",
+    "src": "/images/hero-landscape-web/Downtown_Matsuyama.jpg",
     "label": "DOWNTOWN MATSUYAMA",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Fuji.jpeg",
+    "src": "/images/hero-landscape-web/Fuji.jpeg",
     "label": "FUJI",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Gibraltar.JPG",
+    "src": "/images/hero-landscape-web/Gibraltar.JPG",
     "label": "GIBRALTAR",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Gros_Piton.jpeg",
+    "src": "/images/hero-landscape-web/Gros_Piton.jpeg",
     "label": "GROS PITON",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Honolulu.jpg",
+    "src": "/images/hero-landscape-web/Honolulu.jpg",
     "label": "HONOLULU",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Kyoto.jpeg",
+    "src": "/images/hero-landscape-web/Kyoto.jpeg",
     "label": "KYOTO",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Malbun.JPG",
+    "src": "/images/hero-landscape-web/Malbun.JPG",
     "label": "MALBUN",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Marigot.jpeg",
+    "src": "/images/hero-landscape-web/Marigot.jpeg",
     "label": "MARIGOT",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Matsuyama.jpeg",
+    "src": "/images/hero-landscape-web/Matsuyama.jpeg",
     "label": "MATSUYAMA",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Osaka.jpeg",
+    "src": "/images/hero-landscape-web/Osaka.jpeg",
     "label": "OSAKA",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Sapporo.jpeg",
+    "src": "/images/hero-landscape-web/Sapporo.jpeg",
     "label": "SAPPORO",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Singapore.jpeg",
+    "src": "/images/hero-landscape-web/Singapore.jpeg",
     "label": "SINGAPORE",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Sydney.jpeg",
+    "src": "/images/hero-landscape-web/Sydney.jpeg",
     "label": "SYDNEY",
     "position": "center 48%"
   },
   {
-    "src": "/images/hero-landscape/Vatican.jpeg",
+    "src": "/images/hero-landscape-web/Vatican.jpeg",
     "label": "VATICAN",
     "position": "center 48%"
   }
@@ -78,57 +78,57 @@ export const landscapeHeroImages: HeroImage[] = [
 
 export const portraitHeroImages: HeroImage[] = [
   {
-    "src": "/images/hero-portrait/Hanoi.png",
+    "src": "/images/hero-portrait-web/Hanoi.png",
     "label": "HANOI",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Hill_of_the_Buddha.jpeg",
+    "src": "/images/hero-portrait-web/Hill_of_the_Buddha.jpeg",
     "label": "HILL OF THE BUDDHA",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Kyoto.jpeg",
+    "src": "/images/hero-portrait-web/Kyoto.jpeg",
     "label": "KYOTO",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/San_Marino.jpeg",
+    "src": "/images/hero-portrait-web/San_Marino.jpeg",
     "label": "SAN MARINO",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Sapporo.jpeg",
+    "src": "/images/hero-portrait-web/Sapporo.jpeg",
     "label": "SAPPORO",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Singapore.jpeg",
+    "src": "/images/hero-portrait-web/Singapore.jpeg",
     "label": "SINGAPORE",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Sydney.jpeg",
+    "src": "/images/hero-portrait-web/Sydney.jpeg",
     "label": "SYDNEY",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Sydney_Zoo.jpeg",
+    "src": "/images/hero-portrait-web/Sydney_Zoo.jpeg",
     "label": "SYDNEY ZOO",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Tokyo.jpeg",
+    "src": "/images/hero-portrait-web/Tokyo.jpeg",
     "label": "TOKYO",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Victoria.jpeg",
+    "src": "/images/hero-portrait-web/Victoria.jpeg",
     "label": "VICTORIA",
     "position": "center 42%"
   },
   {
-    "src": "/images/hero-portrait/Vienna.jpeg",
+    "src": "/images/hero-portrait-web/Vienna.jpeg",
     "label": "VIENNA",
     "position": "center 42%"
   }

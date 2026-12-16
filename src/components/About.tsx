@@ -50,7 +50,7 @@ export default function About() {
         <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_.85fr] lg:gap-16">
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .25 }}>
             <div className="eyebrow">About</div>
-            <h2 className="section-title">Engineering with<br /><span className="text-slate-500">research instincts.</span></h2>
+            <h2 className="section-title">Engineering and<br /><span className="text-slate-500">applied research.</span></h2>
             <div className="mt-8 max-w-2xl">
               <p className="text-lg leading-8 text-slate-300">I’m a software engineer based in New Jersey, currently building large-scale systems at Amazon. My work sits where rigorous computer science meets production engineering.</p>
               <p className="mt-5 leading-7 text-slate-400">My academic work at the University of Michigan spanned computer science, computer engineering, and international engineering. I’m drawn to machine learning, computer vision, optimization, robotics, distributed systems, geography, and mapping—especially ideas that can move from a prototype into something dependable and widely useful.</p>

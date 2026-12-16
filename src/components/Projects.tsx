@@ -3,7 +3,8 @@ import { ArrowUpRight, Check, ChevronDown, ChevronLeft, ChevronRight, ChevronUp,
 import { useEffect, useMemo, useState } from 'react'
 import { getProjectSlug, projectCategories, projects, type Project } from '../data/projects'
 
-const highlightedProjectTitles = [
+// Shown in the Home page's featured carousel.
+const homeFeaturedProjectTitles = [
   'Autonomous Coding Agent',
   'AI Efficiency Dashboard',
   'AI Efficiency Agent',
@@ -15,6 +16,14 @@ const highlightedProjectTitles = [
   'Quantum Study Group Coordinator',
   'MadiTaylorPhoto Website',
   'Personal Website',
+]
+
+// Shown by default (not behind "See more projects") on the full Projects page.
+const highlightedProjectTitles = [
+  ...homeFeaturedProjectTitles,
+  'Data Lake Column-Level Privacy',
+  'Tech Survey Platform',
+  'Alexa Kids Mode',
 ]
 
 const highlightedProjectTitleSet = new Set(highlightedProjectTitles)
@@ -62,6 +71,9 @@ export default function Projects({ featured = false }: { featured?: boolean }) {
   const highlightedProjects = useMemo(() => highlightedProjectTitles
     .map((title) => projects.find((project) => project.title === title))
     .filter((project): project is Project => Boolean(project)), [])
+  const homeFeaturedProjects = useMemo(() => homeFeaturedProjectTitles
+    .map((title) => projects.find((project) => project.title === title))
+    .filter((project): project is Project => Boolean(project)), [])
   const archiveProjects = useMemo(() => projects.filter((project) => !highlightedProjectTitleSet.has(project.title)), [])
   const searchableProjects = useMemo(() => archiveLoaded ? [...highlightedProjects, ...archiveProjects] : highlightedProjects, [archiveLoaded, highlightedProjects, archiveProjects])
   const availableCategories = useMemo(() => projectCategories.filter((item) => item === 'All' || searchableProjects.some((project) => project.categories.includes(item))), [searchableProjects])
@@ -74,9 +86,9 @@ export default function Projects({ featured = false }: { featured?: boolean }) {
   }, [archiveLoaded, archiveProjects, effectiveCategory, search])
   const featuredWindowSize = isMobileCarousel ? 1 : desktopFeaturedWindowSize
   const featuredStep = featuredWindowSize
-  const maxFeaturedStart = Math.max(highlightedProjects.length - featuredWindowSize, 0)
+  const maxFeaturedStart = Math.max(homeFeaturedProjects.length - featuredWindowSize, 0)
   const effectiveFeaturedStart = Math.min(featuredStart, maxFeaturedStart)
-  const visibleProjects = featured ? highlightedProjects.slice(effectiveFeaturedStart, effectiveFeaturedStart + featuredWindowSize) : visibleHighlightedProjects
+  const visibleProjects = featured ? homeFeaturedProjects.slice(effectiveFeaturedStart, effectiveFeaturedStart + featuredWindowSize) : visibleHighlightedProjects
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(max-width: 767px)')

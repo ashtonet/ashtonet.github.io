@@ -126,15 +126,6 @@ export const projects: Project[] = [
     description: `A public-safe summary of designing column-level privacy enforcement across a large data lake, covering 18 protected columns and roughly 13 datasets with hundreds of active subscriptions. The design removed a multi-week privacy review from the path for most data consumers, and the Audible team adopted it as the template for its own CLI telemetry design.`
   },
   {
-    title: 'Self-Service Data Access for Leadership',
-    languages: ['Python', 'Bash', 'SQL', 'Redshift', 'IAM', 'Claude Code'],
-    categories: ['Python', 'SQL', 'Data'],
-    image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1800&q=80',
-    href: '#/projects/self-service-data-access-for-leadership',
-    date: '2025 - 2026',
-    description: `A public-safe summary of a self-initiated project giving company leaders secure, natural-language access to their own data, after noticing their questions often passed through two or three people before reaching an engineer. Designed a read-only analyst role validated with 33 of 33 access-policy simulations, and built a query CLI with short-lived credentials and an AI assistant that writes SQL from a self-rebuilding catalog of 800+ official metrics and checks its own results against published values. Now used directly by Finance and a VP, who built his own AI spend tools on top of it.`
-  },
-  {
     title: 'Tech Survey Platform',
     languages: ['Ruby on Rails', 'JavaScript', 'AWS Lambda', 'CloudWatch', 'S3'],
     categories: ['Web'],

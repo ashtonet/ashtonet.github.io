@@ -122,7 +122,7 @@ export default function About() {
 
         <div className="mt-20">
           <div className="eyebrow">Teaching & mentoring</div>
-          <h3 className="mt-3 text-3xl font-semibold tracking-[-.04em] text-white">Helping others get unstuck.</h3>
+          <h3 className="mt-3 text-3xl font-semibold tracking-[-.04em] text-white">Study groups, and onboarding.</h3>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {teaching.map((item, index) => (
               <motion.div key={item.name} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .05 }} className="glass card flex items-start gap-4 p-5">

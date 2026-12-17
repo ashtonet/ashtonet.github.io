@@ -49,7 +49,7 @@ export const spanishPhrases: Record<string, string> = {
   'Geography': 'Geografía', 'A lifelong interest in countries, capitals, flags, mapping, navigation, and the technology behind digital maps.': 'Un interés de toda la vida por los países, capitales, banderas, mapas, navegación y la tecnología cartográfica.',
   'Experience': 'Experiencia', 'Building for real-world scale.': 'Construyendo para la escala del mundo real.', 'Software Development Engineer': 'Ingeniero de desarrollo de software', 'Full-time': 'Tiempo completo',
   'Volunteering': 'Voluntariado',
-  'Service beyond the resume.': 'Servicio más allá del currículum.',
+  'Volunteer work.': 'Trabajo voluntario.',
   'A few ways I’ve stayed involved in community, civic, and service-focused work.': 'Algunas formas en que me he mantenido involucrado en trabajos comunitarios, cívicos y de servicio.',
   'Volunteer': 'Voluntario',
   'The Kosciuszko Foundation': 'The Kosciuszko Foundation',

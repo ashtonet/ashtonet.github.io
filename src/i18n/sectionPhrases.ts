@@ -48,7 +48,7 @@ const p: Record<string, T> = {
   'Experience': ['Berufserfahrung','Expérience','Doświadczenie'],
   'Building for real-world scale.': ['Entwicklung für reale Größenordnungen.','Concevoir à l’échelle du monde réel.','Tworzenie na skalę rzeczywistego świata.'],
   'Volunteering': ['Ehrenamt','Bénévolat','Wolontariat'],
-  'Service beyond the resume.': ['Engagement über den Lebenslauf hinaus.','Un engagement au-delà du CV.','Zaangażowanie poza CV.'],
+  'Volunteer work.': ['Ehrenamtliche Arbeit.','Travail bénévole.','Praca wolontariacka.'],
   'A few ways I’ve stayed involved in community, civic, and service-focused work.': ['Einige Wege, wie ich mich in Community-, zivilgesellschaftlicher und serviceorientierter Arbeit engagiert habe.','Quelques façons dont je suis resté impliqué dans le travail communautaire, civique et de service.','Kilka sposobów, w jakie angażowałem się w działania społeczne, obywatelskie i usługowe.'],
   'Volunteer': ['Ehrenamtlicher','Bénévole','Wolontariusz'],
   'The Kosciuszko Foundation': ['The Kosciuszko Foundation','The Kosciuszko Foundation','The Kosciuszko Foundation'],

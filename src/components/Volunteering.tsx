@@ -29,7 +29,7 @@ export default function Volunteering() {
         <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div>
             <div className="eyebrow">Volunteering</div>
-            <h2 className="section-title">Service beyond the resume.</h2>
+            <h2 className="section-title">Volunteer work.</h2>
             <p className="section-copy">A few ways I’ve stayed involved in community, civic, and service-focused work.</p>
           </div>
         </div>

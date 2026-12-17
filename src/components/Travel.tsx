@@ -437,7 +437,7 @@ export function HomeGlobeSection() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div>
             <div className="eyebrow">Travel globe</div>
-            <h2 className="section-title">A world view of where I’ve been.</h2>
+            <h2 className="section-title">Where I’ve traveled.</h2>
             <p className="section-copy">Spin through the same travel data from the atlas, with countries, cities, and lived-in places layered onto an interactive globe.</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row lg:items-end">

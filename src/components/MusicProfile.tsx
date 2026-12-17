@@ -188,7 +188,7 @@ export default function MusicProfile() {
               <div className="absolute right-0 top-0 h-48 w-48 rounded-full bg-rose-500/10 blur-3xl" />
               <div className="relative">
                 <div className="eyebrow before:bg-gradient-to-r before:from-rose-400 before:to-fuchsia-500">Listening lately</div>
-                <h2 id="music-profile-title" className="mt-4 text-4xl font-semibold tracking-[-.045em] text-white sm:text-5xl">What’s been on repeat.</h2>
+                <h2 id="music-profile-title" className="mt-4 text-4xl font-semibold tracking-[-.045em] text-white sm:text-5xl">Music I’ve been listening to.</h2>
 
                 {loading && <div className="mt-10 flex items-center gap-3 text-sm text-slate-500"><LoaderCircle size={17} className="animate-spin" /> Loading recent listens…</div>}
 

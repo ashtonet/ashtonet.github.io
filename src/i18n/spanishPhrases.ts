@@ -102,7 +102,7 @@ export const spanishPhrases: Record<string, string> = {
   'All': 'Todos', 'Web': 'Web', 'Assembly': 'Ensamblador', 'Quantum': 'Cuántica', 'Cryptography': 'Criptografía', 'XR': 'Realidad extendida', 'Data': 'Datos',
   'Search projects': 'Buscar proyectos', 'Search projects or technologies': 'Buscar proyectos o tecnologías', 'Filter projects by category': 'Filtrar proyectos por categoría', 'No projects match that filter.': 'Ningún proyecto coincide con ese filtro.',
   'Research': 'Investigación', 'Questions worth chasing.': 'Preguntas que vale la pena explorar.', 'I’m interested in work that is theoretically grounded, empirically honest, and useful outside the lab.': 'Me interesa el trabajo con bases teóricas, honestidad empírica y utilidad fuera del laboratorio.',
-  'Computational cognition in practice.': 'Cognición computacional en la práctica.',
+  'Computational neuroscience research.': 'Investigación en neurociencia computacional.',
   'My research experience is rooted in the Polk Lab at the University of Michigan, where I contributed to computational neuroscience work using MATLAB, Git, and structured research workflows.': 'Mi experiencia de investigación está vinculada al Polk Lab de la Universidad de Michigan, donde contribuí a trabajos de neurociencia computacional usando MATLAB, Git y flujos de investigación estructurados.',
   'University of Michigan · Polk Lab': 'Universidad de Michigan · Polk Lab',
   'Computational Neuroscience Research Assistant': 'Asistente de investigación en neurociencia computacional',

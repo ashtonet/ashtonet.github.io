@@ -16,7 +16,7 @@ export default function Research() {
           <div className="flex justify-center">
             <div className="eyebrow">Research</div>
           </div>
-          <h2 className="section-title">Computational cognition in practice.</h2>
+          <h2 className="section-title">Computational neuroscience research.</h2>
           <p className="section-copy mx-auto">My research experience is rooted in the Polk Lab at the University of Michigan, where I contributed to computational neuroscience work using MATLAB, Python, Git, and structured research workflows.</p>
         </div>
 

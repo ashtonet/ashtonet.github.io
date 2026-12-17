@@ -179,7 +179,7 @@ export default function MusicProfile() {
                     <a href={leadTrack.url} target="_blank" rel="noreferrer" aria-label={`Open ${leadTrack.name} on Apple Music`} className="absolute -bottom-2 -right-2 z-10 grid h-10 w-10 place-items-center rounded-full border border-white/25 bg-black/70 text-white shadow-xl backdrop-blur transition hover:scale-105 hover:bg-black/85"><ArrowUpRight size={16} /></a>
                   </div>}
                   <div className="flex h-10 items-end gap-1.5" aria-hidden="true">{bars.map((height, index) => <span key={index} className="music-bar w-1.5 rounded-full bg-white/85" style={{ height, animationDelay: `${index * -.11}s` }} />)}</div>
-                  {leadTrack ? <div className="mt-7 sm:mt-5"><p className="text-lg font-semibold text-white">{leadTrack.name}</p><p className="mt-1 text-sm text-white/70">{leadTrack.artist}{leadTrack.album ? ` · ${leadTrack.album}` : ''}</p></div> : <p className="mt-7 text-sm text-white/70 sm:mt-5">A small window into what’s in my headphones.</p>}
+                  {leadTrack ? <div className="mt-7 sm:mt-5"><p className="text-lg font-semibold text-white">{leadTrack.name}</p><p className="mt-1 text-sm text-white/70">{leadTrack.artist}{leadTrack.album ? ` · ${leadTrack.album}` : ''}</p></div> : <p className="mt-7 text-sm text-white/70 sm:mt-5">Recently played music.</p>}
                 </div>
               </div>
             </div>

@@ -220,7 +220,7 @@ export default function MusicProfile() {
                   </div>
                 </div>}
 
-                {!loading && (!available || data.tracks.length === 0) && <p className="mt-5 max-w-xl leading-7 text-slate-400">Music follows me through coding sessions, long drives, and everything between. Browse my public profile to see the playlists and music I’m sharing.</p>}
+                {!loading && (!available || data.tracks.length === 0) && <p className="mt-5 max-w-xl leading-7 text-slate-400">Recent listening data isn’t available right now. See my playlists and music on my public profile.</p>}
 
                 <div className="mt-8 flex flex-wrap items-center gap-3">
                   <a href={appleProfileUrl} target="_blank" rel="noreferrer" className="secondary-button w-full sm:w-auto"><Headphones size={16} /> Apple Music <ArrowUpRight size={15} /></a>

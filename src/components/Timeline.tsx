@@ -307,7 +307,7 @@ const milestoneEvents: TimelineEvent[] = [
   {
     dateLabel: 'September 2024',
     sortDate: '2024-09-01T00:00:01',
-    title: 'Amazon internship',
+    title: 'AWS internship',
     text: 'Completed a Fall 2024 SDE internship on Alexa endpoint experiences in Boston.',
     kind: 'milestone',
     meta: 'Experience',
@@ -326,7 +326,7 @@ const milestoneEvents: TimelineEvent[] = [
   {
     dateLabel: 'June 2025',
     sortDate: '2025-06-01T00:00:00',
-    title: 'Amazon full-time',
+    title: 'AWS full-time',
     text: 'Started full-time at AWS, working on developer-insights platforms, observability, data pipelines, and engineering automation tooling.',
     kind: 'milestone',
     meta: 'Experience',

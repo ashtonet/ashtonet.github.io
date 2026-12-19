@@ -19,7 +19,7 @@ const homeFeaturedProjectTitles = [
 ]
 
 // Shown by default (not behind "See more projects") on the full Projects page.
-// Grouped: Amazon/professional work first, then academic/research, then personal/web.
+// Grouped: AWS/professional work first, then academic/research, then personal/web.
 const highlightedProjectTitles = [
   'Autonomous Coding Agent',
   'AI Efficiency Dashboard',

@@ -35,7 +35,7 @@ const teaching = [
   },
   {
     name: 'Engineering Mentoring & Onboarding',
-    org: 'Amazon',
+    org: 'AWS',
     bullets: [
       'Mentored and onboarded 3 new-graduate engineers and 1 intern into team codebases, operational practices, software delivery workflows, and engineering standards.',
       'Onboarded 3 senior leaders and 2 Finance staff onto AI-assisted data tooling so they could run their own analyses.',
@@ -52,7 +52,7 @@ export default function About() {
             <div className="eyebrow">About</div>
             <h2 className="section-title">Engineering and<br /><span className="text-slate-500">applied research.</span></h2>
             <div className="mt-8 max-w-2xl">
-              <p className="text-lg leading-8 text-slate-300">I’m a software engineer based in New Jersey, currently building large-scale systems at Amazon. My work sits where rigorous computer science meets production engineering.</p>
+              <p className="text-lg leading-8 text-slate-300">I’m a software engineer based in New Jersey, currently building large-scale systems at AWS. My work sits where rigorous computer science meets production engineering.</p>
               <p className="mt-5 leading-7 text-slate-400">My academic work at the University of Michigan spanned computer science, computer engineering, and international engineering. I’m drawn to machine learning, computer vision, AI agents, optimization, robotics, distributed systems, geography, and mapping, especially ideas that can move from a prototype into something dependable and widely useful.</p>
             </div>
           </motion.div>

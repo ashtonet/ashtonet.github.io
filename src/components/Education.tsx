@@ -9,7 +9,7 @@ const schools = [
       { name: 'University of Michigan Rackham Graduate School', href: 'https://rackham.umich.edu' },
       { name: 'College of Engineering', href: 'https://www.engin.umich.edu' },
     ],
-    note: 'Summa cum laude, GPA 4.00 / 4.00, completed while working full-time at Amazon. Coursework spanned machine learning, robotic kinematics and dynamics, applied math for robotics, cryptography, quantum computing, and statistics with R.',
+    note: 'Summa cum laude, GPA 4.00 / 4.00, completed while working full-time at AWS. Coursework spanned machine learning, robotic kinematics and dynamics, applied math for robotics, cryptography, quantum computing, and statistics with R.',
   },
   {
     range: '2022 — 2025',

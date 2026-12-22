@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SOURCE_DIR="$ROOT_DIR/public"
 OUTPUT_DIR="$ROOT_DIR/public/generated-pdfs"
-DOCS=("cv" "resume")
+DOCS=("cv" "resume" "resume-ai-solutions" "resume-quant")
 
 if command -v latexmk >/dev/null 2>&1; then
   COMPILER="latexmk"

@@ -13,12 +13,12 @@ fi
 
 npm run build:pdfs
 
-if ! git diff --quiet -- public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf; then
+if ! git diff --quiet -- public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-ai-solutions.pdf public/generated-pdfs/resume-quant.pdf; then
   cat >&2 <<'EOF'
 Generated PDFs changed during pre-push.
 
 Commit the updated files, then push again:
-  git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf
+  git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-ai-solutions.pdf public/generated-pdfs/resume-quant.pdf
   git commit -m "Update generated PDFs"
   git push
 EOF

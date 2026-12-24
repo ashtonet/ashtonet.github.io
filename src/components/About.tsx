@@ -106,16 +106,16 @@ export default function About() {
           <h3 className="mt-3 text-3xl font-semibold tracking-[-.04em] text-white">Clubs and other activities.</h3>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {activities.map((item, index) => (
-              <motion.div key={item.name} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .05 }} className="glass card flex items-start gap-4 p-5">
+              <motion.a href={item.href} target="_blank" rel="noreferrer" key={item.name} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .05 }} className="glass card group flex items-start gap-4 p-5 transition hover:border-white/20">
                 <div className="icon-box shrink-0"><Users size={17} /></div>
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <a href={item.href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-white transition hover:text-indigo-300">{item.name}<ArrowUpRight size={13} /></a>
+                    <span className="inline-flex items-center gap-1.5 font-semibold text-white transition group-hover:text-indigo-300">{item.name}<ArrowUpRight size={13} /></span>
                   </div>
                   <p className="mt-1 text-sm text-slate-500">{item.date}</p>
                   {item.note && <p className="mt-2 text-sm leading-6 text-slate-500">{item.note}</p>}
                 </div>
-              </motion.div>
+              </motion.a>
             ))}
           </div>
         </div>

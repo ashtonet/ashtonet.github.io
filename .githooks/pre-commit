@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-CHANGED_TEX="$(git diff --cached --name-only -- public/cv.tex public/resume.tex public/resume-ai-solutions.tex public/resume-quant.tex public/resume-plaid-security.tex public/resume-plaid-backend.tex public/resume-plaid-fullstack.tex public/resume-plaid-ml-credit.tex public/resume-plaid-ds-credit.tex)"
+CHANGED_TEX="$(git diff --cached --name-only -- public/cv.tex public/resume.tex public/resume-plaid-security.tex public/resume-plaid-backend.tex public/resume-plaid-fullstack.tex public/resume-plaid-ml-credit.tex public/resume-plaid-ds-credit.tex)"
 
 if [[ -z "$CHANGED_TEX" ]]; then
   exit 0
@@ -18,4 +18,4 @@ EOF
 fi
 
 npm run build:pdfs
-git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-ai-solutions.pdf public/generated-pdfs/resume-quant.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf
+git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf

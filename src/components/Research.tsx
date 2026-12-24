@@ -17,7 +17,7 @@ export default function Research() {
             <div className="eyebrow">Research</div>
           </div>
           <h2 className="section-title">Computational neuroscience research.</h2>
-          <p className="section-copy mx-auto">My research experience is rooted in the Polk Lab at the University of Michigan, where I contributed to computational neuroscience work using MATLAB, Python, Git, and structured research workflows.</p>
+          <p className="section-copy mx-auto">My research experience is rooted in the Polk Lab at the University of Michigan, where I contributed to computational neuroscience work using MATLAB, FS-FAST, Python, Git, and structured research workflows.</p>
         </div>
 
         <motion.article initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .25 }} className="glass card mx-auto mt-12 max-w-5xl overflow-hidden p-0">

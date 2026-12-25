@@ -13,12 +13,12 @@ fi
 
 npm run build:pdfs
 
-if ! git diff --quiet -- public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf; then
+if ! git diff --quiet -- public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf public/generated-pdfs/resume-jane-street-security.pdf; then
   cat >&2 <<'EOF'
 Generated PDFs changed during pre-push.
 
 Commit the updated files, then push again:
-  git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf
+  git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf public/generated-pdfs/resume-jane-street-security.pdf
   git commit -m "Update generated PDFs"
   git push
 EOF

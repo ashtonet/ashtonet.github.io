@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-CHANGED_TEX="$(git diff --cached --name-only -- public/cv.tex public/resume.tex public/resume-plaid-security.tex public/resume-plaid-backend.tex public/resume-plaid-fullstack.tex public/resume-plaid-ml-credit.tex public/resume-plaid-ds-credit.tex public/resume-jane-street-security.tex public/resume-data-engineer.tex public/resume-pdt-research-engineer.tex)"
+CHANGED_TEX="$(git diff --cached --name-only -- public/cv.tex public/resume.tex public/resume-plaid-security.tex public/resume-plaid-backend.tex public/resume-plaid-fullstack.tex public/resume-plaid-ml-credit.tex public/resume-plaid-ds-credit.tex public/resume-jane-street-security.tex public/resume-data-engineer.tex public/resume-pdt-research-engineer.tex public/resume-airbnb-ml-engineer.tex)"
 
 if [[ -z "$CHANGED_TEX" ]]; then
   exit 0
@@ -18,4 +18,4 @@ EOF
 fi
 
 npm run build:pdfs
-git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf public/generated-pdfs/resume-jane-street-security.pdf public/generated-pdfs/resume-data-engineer.pdf public/generated-pdfs/resume-pdt-research-engineer.pdf
+git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf public/generated-pdfs/resume-jane-street-security.pdf public/generated-pdfs/resume-data-engineer.pdf public/generated-pdfs/resume-pdt-research-engineer.pdf public/generated-pdfs/resume-airbnb-ml-engineer.pdf

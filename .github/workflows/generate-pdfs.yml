@@ -21,6 +21,7 @@ on:
       - public/resume-notion-infra-security.tex
       - public/resume-openai-security-observability.tex
       - public/resume-openai-codex-agent.tex
+      - public/resume-openai-observability.tex
       - scripts/build-tex-pdfs.sh
       - .github/workflows/generate-pdfs.yml
 
@@ -50,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf public/generated-pdfs/resume-jane-street-security.pdf public/generated-pdfs/resume-data-engineer.pdf public/generated-pdfs/resume-pdt-research-engineer.pdf public/generated-pdfs/resume-airbnb-ml-engineer.pdf public/generated-pdfs/resume-notion-research-engineer.pdf public/generated-pdfs/resume-notion-growth-ds.pdf public/generated-pdfs/resume-notion-infra-security.pdf public/generated-pdfs/resume-openai-security-observability.pdf public/generated-pdfs/resume-openai-codex-agent.pdf
+          git add public/generated-pdfs/cv.pdf public/generated-pdfs/resume.pdf public/generated-pdfs/resume-plaid-security.pdf public/generated-pdfs/resume-plaid-backend.pdf public/generated-pdfs/resume-plaid-fullstack.pdf public/generated-pdfs/resume-plaid-ml-credit.pdf public/generated-pdfs/resume-plaid-ds-credit.pdf public/generated-pdfs/resume-jane-street-security.pdf public/generated-pdfs/resume-data-engineer.pdf public/generated-pdfs/resume-pdt-research-engineer.pdf public/generated-pdfs/resume-airbnb-ml-engineer.pdf public/generated-pdfs/resume-notion-research-engineer.pdf public/generated-pdfs/resume-notion-growth-ds.pdf public/generated-pdfs/resume-notion-infra-security.pdf public/generated-pdfs/resume-openai-security-observability.pdf public/generated-pdfs/resume-openai-codex-agent.pdf public/generated-pdfs/resume-openai-observability.pdf
           if git diff --cached --quiet; then
             echo "Generated PDFs are already current."
           else
